@@ -37,3 +37,24 @@
 .password-field.error {
     -fx-border-color: #e53935; /* Red border color for error */
 }
+
+/* Style for Button */
+.button {
+    -fx-background-color: #0096c9; /* Blue background color */
+    -fx-text-fill: white; /* White text color */
+    -fx-font-size: 14px; /* Font size */
+    -fx-padding: 8px 16px; /* Padding around text */
+    -fx-border-radius: 5px; /* Border radius */
+}
+
+/* Mouse hover effect */
+.button:hover {
+    -fx-background-color: #0077a3; /* Darker blue background on hover */
+}
+
+/* Pressed state */
+.button:pressed {
+    -fx-background-color: #005c7f; /* Even darker blue background when pressed */
+}
+
+
