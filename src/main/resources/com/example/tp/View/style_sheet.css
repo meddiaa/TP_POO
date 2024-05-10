@@ -1,0 +1,39 @@
+/* Style for TextField */
+.text-field {
+    -fx-background-color: #f0f0f0; /* Light gray background */
+    -fx-text-fill: #333333; /* Dark gray text color */
+    -fx-padding: 8px; /* Padding around text */
+    -fx-font-size: 14px; /* Font size */
+    -fx-border-color: #cccccc; /* Light gray border color */
+    -fx-border-width: 1px; /* Border width */
+    -fx-border-radius: 5px; /* Border radius */
+}
+
+/* Style for PasswordField */
+.password-field {
+    -fx-background-color: #f0f0f0; /* Light gray background */
+    -fx-text-fill: #333333; /* Dark gray text color */
+    -fx-padding: 8px; /* Padding around text */
+    -fx-font-size: 14px; /* Font size */
+    -fx-border-color: #cccccc; /* Light gray border color */
+    -fx-border-width: 1px; /* Border width */
+    -fx-border-radius: 5px; /* Border radius */
+}
+
+/* Mouse hover effect */
+.text-field:hover,
+.password-field:hover {
+    -fx-background-color: #e0e0e0; /* Lighter gray background on hover */
+}
+
+/* Focused (active) state */
+.text-field:focused,
+.password-field:focused {
+    -fx-border-color: #0096c9; /* Blue border color on focus */
+}
+
+/* Error state (red border) */
+.text-field.error,
+.password-field.error {
+    -fx-border-color: #e53935; /* Red border color for error */
+}
