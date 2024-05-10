@@ -7,3 +7,5 @@ public abstract class Atelier {
     private ArrayList<Patient> patients;
     private static int duree = 60;
 }
+
+
