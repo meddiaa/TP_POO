@@ -4,7 +4,7 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 
-public class ConnexionBdd {
+public class ConnexionBdd { // just a comment
     private static final String DB_NAME = "TP_POO";
     private static final String DB_USER = "root";
     private static final String DB_PASS = "moh@med18082004";
