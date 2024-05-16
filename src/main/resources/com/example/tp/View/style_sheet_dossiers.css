@@ -1,0 +1,52 @@
+
+.root {
+    -fx-background-color: #f0f0f0;
+}
+
+.vbox-container {
+    -fx-alignment: center;
+}
+
+#LabelTitle {
+    -fx-text-fill: #ffffff;
+    -fx-padding: 15px 0 0 30px;
+}
+#LabelLogout{
+    -fx-text-fill: #ffffff;
+    -fx-padding: 15px 0 0 10px;
+}
+#LabelUserName{
+    -fx-text-fill: #ffffff;
+    -fx-padding: 15px 0 0 10px;
+}
+
+.button {
+    -fx-text-fill: #ffffff;
+    -fx-background-color: #0096c9;
+    -fx-background-color: linear-gradient(to right, transparent 0%, transparent 2%, #0096c9 2%, #0096c9 100%);
+    -fx-background-size: 200% 100%;
+    -fx-background-position: 1 0;
+    -fx-transition: background-color 0.3s;
+}
+
+.button:hover {
+    -fx-background-color: #007fad;
+}
+
+.button:pressed {
+    -fx-background-color: #005d7f;
+}
+
+.button:focused {
+    -fx-border-color: transparent;
+}
+
+.button.active {
+    -fx-border-color: black;
+}
+
+#BtnFolders{
+    -fx-text-fill: #ffffff;
+    -fx-background-color: #007fad;
+    -fx-cursor: pointer;
+}
