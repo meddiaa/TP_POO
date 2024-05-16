@@ -1,18 +1,15 @@
 package com.example.tp.Controllers;
 
 import com.example.tp.ConnexionBdd;
-import com.example.tp.HelloApplication;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
-import javafx.scene.layout.AnchorPane;
 import javafx.stage.Modality;
 import javafx.stage.Stage;
 
@@ -94,14 +91,13 @@ public class SeConnecterController {
             password.setText("");
         }else{
             ((Node) (event.getSource())).getScene().getWindow().hide(); // fermer la fenetre avant
-            hh(event);
         }
 
 
     }
 
     @FXML
-    public void onSinscrireClick(ActionEvent event) throws IOException {
+    public void onSinscrireClick() throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/com/example/tp/View/nvCompte.fxml"));
         Parent root = fxmlLoader.load();
 
@@ -109,25 +105,9 @@ public class SeConnecterController {
         stage.setTitle("Nouveau compte");
         stage.initModality(Modality.APPLICATION_MODAL); // Optionally, make the new stage modal
         Scene scene = new Scene(root, 400, 600);
-        scene.getStylesheets().add(getClass().getResource("/com/example/tp/View/style_sheet.css").toExternalForm());
+        scene.getStylesheets().add(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/style_sheet.css")).toExternalForm());
 
         stage.setScene(scene);
         stage.showAndWait(); // Use showAndWait() if you want the new stage to be modal
     }
-
-
-    public void hh(ActionEvent event) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/com/example/tp/View/mainMenu.fxml"));
-        Parent root = fxmlLoader.load();
-
-        Stage stage = new Stage();
-        stage.setTitle("Nouveau compte");
-        stage.initModality(Modality.APPLICATION_MODAL); // Optionally, make the new stage modal
-        Scene scene = new Scene(root, 900, 700);
-        scene.getStylesheets().add(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/style_sheet.css")).toExternalForm());
-
-        stage.setScene(scene);
-        stage.show(); // Use showAndWait() if you want the new stage to be modal
-
-    }
-    }
+}
