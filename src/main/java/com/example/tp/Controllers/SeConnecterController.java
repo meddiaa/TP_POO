@@ -35,10 +35,6 @@ public class SeConnecterController {
     @FXML
     private Label WarningLabel;
 
-    private Stage stage;
-    private Scene scene;
-    private Parent root;
-
     @FXML
     public boolean checkLogin(String username , String password){
         boolean loginSuccessful = false;
@@ -80,7 +76,7 @@ public class SeConnecterController {
 
 
     @FXML
-    public void onConnectButtonClick(ActionEvent event) {
+    public void onConnectButtonClick(ActionEvent event) throws IOException {
         String enteredUsername = username.getText().trim(); // superession des espaces avant et apres
         String enteredPassword = password.getText();
 
@@ -96,6 +92,9 @@ public class SeConnecterController {
             password.setStyle("-fx-border-color: red;");
             username.setText("");
             password.setText("");
+        }else{
+            ((Node) (event.getSource())).getScene().getWindow().hide(); // fermer la fenetre avant
+            hh(event);
         }
 
 
@@ -103,25 +102,32 @@ public class SeConnecterController {
 
     @FXML
     public void onSinscrireClick(ActionEvent event) throws IOException {
-        // Load the FXML file
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/com/example/tp/View/nvCompte.fxml"));
         Parent root = fxmlLoader.load();
 
-        // Create a new stage if it doesn't exist
         Stage stage = new Stage();
         stage.setTitle("Nouveau compte");
         stage.initModality(Modality.APPLICATION_MODAL); // Optionally, make the new stage modal
-
-        // Set up the scene with the loaded FXML content
         Scene scene = new Scene(root, 400, 600);
         scene.getStylesheets().add(getClass().getResource("/com/example/tp/View/style_sheet.css").toExternalForm());
 
-        // Set the scene for the stage and show the stage
         stage.setScene(scene);
         stage.showAndWait(); // Use showAndWait() if you want the new stage to be modal
     }
 
 
+    public void hh(ActionEvent event) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/com/example/tp/View/mainMenu.fxml"));
+        Parent root = fxmlLoader.load();
 
+        Stage stage = new Stage();
+        stage.setTitle("Nouveau compte");
+        stage.initModality(Modality.APPLICATION_MODAL); // Optionally, make the new stage modal
+        Scene scene = new Scene(root, 900, 700);
+        scene.getStylesheets().add(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/style_sheet.css")).toExternalForm());
 
-}
+        stage.setScene(scene);
+        stage.show(); // Use showAndWait() if you want the new stage to be modal
+
+    }
+    }
