@@ -1,13 +1,8 @@
-
 package com.example.tp;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
-
-
-
-
 
 public class ConnexionBdd { // just a comment
     private static final String DB_NAME = "TP_POO";

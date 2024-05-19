@@ -1,17 +1,17 @@
 /* Style for TextField */
 .text-field {
-    -fx-background-color: #f0f0f0; /* Light gray background */
     -fx-text-fill: #333333; /* Dark gray text color */
     -fx-padding: 8px; /* Padding around text */
     -fx-font-size: 14px; /* Font size */
     -fx-border-color: #cccccc; /* Light gray border color */
     -fx-border-width: 1px; /* Border width */
     -fx-border-radius: 5px; /* Border radius */
+    -fx-background-color: transparent;
 }
 
 /* Style for PasswordField */
 .password-field {
-    -fx-background-color: #f0f0f0; /* Light gray background */
+    -fx-background-color: transparent;
     -fx-text-fill: #333333; /* Dark gray text color */
     -fx-padding: 8px; /* Padding around text */
     -fx-font-size: 14px; /* Font size */
@@ -56,5 +56,62 @@
 .button:pressed {
     -fx-background-color: #005c7f; /* Even darker blue background when pressed */
 }
+/* Stylish Blue Button */
+.button {
+    -fx-background-color: #0096C9; /* Formal blue background color */
+    -fx-text-fill: white; /* White text color */
+    -fx-font-size: 14px; /* Font size */
+    -fx-font-weight: bold; /* Bold text */
+    -fx-padding: 10px 20px; /* Padding around text */
+    -fx-background-radius: 30px; /* Rounded corners */
+    -fx-border-radius: 30px; /* Rounded corners */
+    -fx-cursor: hand; /* Hand cursor on hover */
+    -fx-border-width: 1px; /* Border width */
+    -fx-border-color: #4285f4; /* Same as background color for a cohesive look */
+}
+
+.button:hover {
+    -fx-background-color: #0085C9; /* Darker blue background on hover */
+}
+
+.button:pressed {
+    -fx-background-color: #2a56b9; /* Pressed state color */
+}
 
 
+
+
+/*style for label*/
+.label {
+
+    -fx-text-fill: #333333; /* Dark gray text color */
+    -fx-alignment: center;
+    -fx-font-family: "Agency FB";
+}
+
+.label-sinscrire{
+    -fx-text-fill: #FFFF;
+    -fx-alignment: center;
+    -fx-font-family: "Agency FB";
+}
+
+.label-warning{
+    -fx-text-fill: #e53935; /* Red text color */
+    -fx-font-size: 14px; /* Font size */
+}
+
+.text-field-sinscrire{
+    /*the background color that suits the color of the anchor pane */
+
+   -fx-background-color: #f8f8f8;
+
+}
+
+.anchor-pane{
+    -fx-background-color: #123;
+}
+
+
+
+
+>>>>>>> 1536f273ff02130dcabbdab5a83afc63dbf2dae2
