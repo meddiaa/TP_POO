@@ -203,7 +203,7 @@
                <font>
                   <Font name="Agency FB Bold" size="35.0" />
                </font></Label>
-            <Button id="BtnRendezvous" fx:id="BtnRendezvous" mnemonicParsing="false" prefHeight="40.0" prefWidth="224.0" text="Rendez-Vous">
+            <Button id="BtnRendezvous" fx:id="BtnRendezvous" mnemonicParsing="false" prefHeight="40.0" prefWidth="224.0" style="-fx-cursor: pointer;" text="Rendez-Vous">
                <font>
                   <Font name="Agency FB Bold" size="20.0" />
                </font>
