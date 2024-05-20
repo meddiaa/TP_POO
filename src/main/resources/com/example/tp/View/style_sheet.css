@@ -58,6 +58,7 @@
 }
 /* Stylish Blue Button */
 .button {
+
     -fx-background-color: #0096C9; /* Formal blue background color */
     -fx-text-fill: white; /* White text color */
     -fx-font-size: 14px; /* Font size */
@@ -111,7 +112,3 @@
     -fx-background-color: #123;
 }
 
-
-
-
->>>>>>> 1536f273ff02130dcabbdab5a83afc63dbf2dae2
