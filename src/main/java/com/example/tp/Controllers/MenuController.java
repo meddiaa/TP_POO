@@ -7,6 +7,7 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
+import javafx.stage.Modality;
 import javafx.stage.Stage;
 
 
@@ -73,5 +74,63 @@ public class MenuController {
         stage.show();
 
     }
+    public void onAjouteRendezvous(ActionEvent event) {
+        try{
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/Consultation.fxml"));
+            Parent root = loader.load();
+            // Create a new stage if it doesn't exist
+            Stage stage = new Stage();
+            stage.setTitle("Ajouter Rendez-vous");
+            stage.initModality(Modality.APPLICATION_MODAL); // Optionally, make the new stage modal
+
+            // Set up the scene with the loaded FXML content
+            Scene scene = new Scene(root, 400, 600);
+
+            // Set the scene for the stage and show the stage
+            stage.setScene(scene);
+            stage.showAndWait();
+        }catch (IOException e) {
+            e.printStackTrace(); // Gérer les éventuelles erreurs de chargement du FXML
+        }
+    }
+    public void onAjouteSeanceDeSuivi(ActionEvent event) {
+        try{
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/SeanceDeSuivi.fxml"));
+            Parent root = loader.load();
+            // Create a new stage if it doesn't exist
+            Stage stage = new Stage();
+            stage.setTitle("Ajouter Rendez-vous");
+            stage.initModality(Modality.APPLICATION_MODAL); // Optionally, make the new stage modal
+
+            // Set up the scene with the loaded FXML content
+            Scene scene = new Scene(root, 400, 600);
+
+            // Set the scene for the stage and show the stage
+            stage.setScene(scene);
+            stage.showAndWait();
+        }catch (IOException e) {
+            e.printStackTrace(); // Gérer les éventuelles erreurs de chargement du FXML
+        }
+    }
+    public void onAjouteAtelier(ActionEvent event) {
+        try{
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/Atelier.fxml"));
+            Parent root = loader.load();
+            // Create a new stage if it doesn't exist
+            Stage stage = new Stage();
+            stage.setTitle("Ajouter Rendez-vous");
+            stage.initModality(Modality.APPLICATION_MODAL); // Optionally, make the new stage modal
+
+            // Set up the scene with the loaded FXML content
+            Scene scene = new Scene(root, 400, 600);
+
+            // Set the scene for the stage and show the stage
+            stage.setScene(scene);
+            stage.showAndWait();
+        }catch (IOException e) {
+            e.printStackTrace(); // Gérer les éventuelles erreurs de chargement du FXML
+        }
+    }
+
 
 }

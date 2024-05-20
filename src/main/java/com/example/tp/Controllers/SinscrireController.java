@@ -1,8 +1,7 @@
 package com.example.tp.Controllers;
 
 import com.example.tp.ConnexionBdd;
-import com.example.tp.HelloApplication;
-import javafx.event.ActionEvent;
+
 import javafx.fxml.FXML;
 
 import javafx.scene.control.Label;
@@ -59,7 +58,7 @@ public class SinscrireController {
 
 
     @FXML
-    public void onSinscrireClick(ActionEvent event) throws SQLException {
+    public void onSinscrireClick() throws SQLException {
         if (textFieldNom.getText().isEmpty() || textFieldPrenom.getText().isEmpty() || textFieldAdresse.getText().isEmpty() || textFieldEmail.getText().isEmpty() || textFieldNum.getText().isEmpty() || passwordField.getText().isEmpty() || textFieldUsername.getText().isEmpty()) {
             textFieldNom.setStyle("-fx-border-color: red");
             textFieldPrenom.setStyle("-fx-border-color: red");

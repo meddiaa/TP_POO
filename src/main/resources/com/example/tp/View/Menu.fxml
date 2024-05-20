@@ -11,12 +11,12 @@
 
 <AnchorPane prefHeight="730.0" prefWidth="823.0" style="-fx-background-color: #e0eae#f0f0f09;" stylesheets="@style_sheet_menu.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tp.Controllers.MenuController">
    <children>
-      <Button layoutX="598.0" layoutY="567.0" mnemonicParsing="false" prefHeight="75.0" prefWidth="167.0" style="-fx-background-color: #0096c9; -fx-border-radius: 5px;" text="Ajouter un nouveau rendez-vous" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+      <Button layoutX="455.0" layoutY="567.0" mnemonicParsing="false" onAction="#onAjouteRendezvous" prefHeight="75.0" prefWidth="167.0" style="-fx-background-color: #0096c9; -fx-border-radius: 5px;" text="Ajouter une Consultation" textAlignment="CENTER" textFill="WHITE" wrapText="true">
          <font>
             <Font name="Agency FB Bold" size="20.0" />
          </font>
       </Button>
-      <Button layoutX="306.0" layoutY="567.0" mnemonicParsing="false" prefHeight="75.0" prefWidth="194.0" style="-fx-background-color: #0096c9; -fx-border-radius: 5px;" text="Afficher les rendez-vous d'une date " textAlignment="CENTER" textFill="WHITE" wrapText="true">
+      <Button layoutX="435.0" layoutY="447.0" mnemonicParsing="false" prefHeight="75.0" prefWidth="194.0" style="-fx-background-color: #0096c9; -fx-border-radius: 5px;" text="Afficher les rendez-vous d'une date " textAlignment="CENTER" textFill="WHITE" wrapText="true">
          <font>
             <Font name="Agency FB Bold" size="20.0" />
          </font>
@@ -26,173 +26,173 @@
             <Font name="System Bold" size="30.0" />
          </font>
       </Label>
-      <Rectangle arcHeight="20.0" arcWidth="400.0" fill="WHITE" height="265.0" layoutX="345.0" layoutY="234.0" stroke="BLACK" strokeLineCap="ROUND" strokeType="INSIDE" strokeWidth="0.0" width="388.0" />
-      <Rectangle arcHeight="20.0" arcWidth="400.0" fill="#0096c9" height="54.0" layoutX="345.0" layoutY="231.0" stroke="BLACK" strokeLineCap="ROUND" strokeType="INSIDE" strokeWidth="0.0" width="388.0" />
-      <Circle fill="#e0eae9" layoutX="393.0" layoutY="333.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="393.0" layoutY="377.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="393.0" layoutY="420.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="393.0" layoutY="463.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="446.0" layoutY="333.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="446.0" layoutY="377.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="446.0" layoutY="420.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="446.0" layoutY="463.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="498.0" layoutY="334.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="498.0" layoutY="378.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="498.0" layoutY="421.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="498.0" layoutY="464.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="550.0" layoutY="334.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="550.0" layoutY="378.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="550.0" layoutY="421.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="550.0" layoutY="464.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="600.0" layoutY="333.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="600.0" layoutY="377.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="600.0" layoutY="420.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="600.0" layoutY="463.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="649.0" layoutY="334.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="649.0" layoutY="378.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="649.0" layoutY="421.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="649.0" layoutY="464.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="695.0" layoutY="334.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="695.0" layoutY="378.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="695.0" layoutY="421.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <Circle fill="#e0eae9" layoutX="695.0" layoutY="464.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
-      <DatePicker fx:id="call" layoutX="455.0" layoutY="245.0" style="-fx-background-color: #e0eae9;" />
-      <Label layoutX="386.0" layoutY="319.0" text="1" textFill="#425c59">
+      <Rectangle arcHeight="20.0" arcWidth="400.0" fill="WHITE" height="265.0" layoutX="345.0" layoutY="159.0" stroke="BLACK" strokeLineCap="ROUND" strokeType="INSIDE" strokeWidth="0.0" width="388.0" />
+      <Rectangle arcHeight="20.0" arcWidth="400.0" fill="#0096c9" height="54.0" layoutX="345.0" layoutY="156.0" stroke="BLACK" strokeLineCap="ROUND" strokeType="INSIDE" strokeWidth="0.0" width="388.0" />
+      <Circle fill="#e0eae9" layoutX="393.0" layoutY="258.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="393.0" layoutY="302.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="393.0" layoutY="345.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="393.0" layoutY="388.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="446.0" layoutY="258.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="446.0" layoutY="302.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="446.0" layoutY="345.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="446.0" layoutY="388.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="498.0" layoutY="259.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="498.0" layoutY="303.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="498.0" layoutY="346.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="498.0" layoutY="389.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="550.0" layoutY="259.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="550.0" layoutY="303.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="550.0" layoutY="346.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="550.0" layoutY="389.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="600.0" layoutY="258.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="600.0" layoutY="302.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="600.0" layoutY="345.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="600.0" layoutY="388.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="649.0" layoutY="259.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="649.0" layoutY="303.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="649.0" layoutY="346.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="649.0" layoutY="389.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="695.0" layoutY="259.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="695.0" layoutY="303.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="695.0" layoutY="346.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fill="#e0eae9" layoutX="695.0" layoutY="389.0" radius="18.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <DatePicker fx:id="call" layoutX="455.0" layoutY="170.0" style="-fx-background-color: #e0eae9;" />
+      <Label layoutX="386.0" layoutY="244.0" text="1" textFill="#425c59">
          <font>
             <Font name="Consolas" size="24.0" />
          </font>
       </Label>
-      <Label layoutX="439.0" layoutY="319.0" text="2" textFill="#425c59">
+      <Label layoutX="439.0" layoutY="244.0" text="2" textFill="#425c59">
          <font>
             <Font name="Consolas" size="24.0" />
          </font>
       </Label>
-      <Label layoutX="491.0" layoutY="320.0" text="3" textFill="#425c59">
+      <Label layoutX="491.0" layoutY="245.0" text="3" textFill="#425c59">
          <font>
             <Font name="Consolas" size="24.0" />
          </font>
       </Label>
-      <Label layoutX="543.0" layoutY="320.0" text="4" textFill="#425c59">
+      <Label layoutX="543.0" layoutY="245.0" text="4" textFill="#425c59">
          <font>
             <Font name="Consolas" size="24.0" />
          </font>
       </Label>
-      <Label layoutX="593.0" layoutY="320.0" text="5" textFill="#425c59">
+      <Label layoutX="593.0" layoutY="245.0" text="5" textFill="#425c59">
          <font>
             <Font name="Consolas" size="24.0" />
          </font>
       </Label>
-      <Label layoutX="642.0" layoutY="320.0" text="6" textFill="#425c59">
+      <Label layoutX="642.0" layoutY="245.0" text="6" textFill="#425c59">
          <font>
             <Font name="Consolas" size="24.0" />
          </font>
       </Label>
-      <Label layoutX="688.0" layoutY="320.0" text="7" textFill="#425c59">
+      <Label layoutX="688.0" layoutY="245.0" text="7" textFill="#425c59">
          <font>
             <Font name="Consolas" size="24.0" />
          </font>
       </Label>
-      <Label layoutX="385.0" layoutY="364.0" text="8" textFill="#425c59">
+      <Label layoutX="385.0" layoutY="289.0" text="8" textFill="#425c59">
          <font>
             <Font name="Consolas" size="24.0" />
          </font>
       </Label>
-      <Label layoutX="438.0" layoutY="364.0" text="9" textFill="#425c59">
+      <Label layoutX="438.0" layoutY="289.0" text="9" textFill="#425c59">
          <font>
             <Font name="Consolas" size="24.0" />
          </font>
       </Label>
-      <Label layoutX="488.0" layoutY="367.0" text="10" textFill="#425c59">
+      <Label layoutX="488.0" layoutY="292.0" text="10" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="540.0" layoutY="366.0" text="11" textFill="#425c59">
+      <Label layoutX="540.0" layoutY="291.0" text="11" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="590.0" layoutY="367.0" text="12" textFill="#425c59">
+      <Label layoutX="590.0" layoutY="292.0" text="12" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="639.0" layoutY="367.0" text="13" textFill="#425c59">
+      <Label layoutX="639.0" layoutY="292.0" text="13" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="685.0" layoutY="367.0" text="14" textFill="#425c59">
+      <Label layoutX="685.0" layoutY="292.0" text="14" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="383.0" layoutY="410.0" text="15" textFill="#425c59">
+      <Label layoutX="383.0" layoutY="335.0" text="15" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="435.0" layoutY="409.0" text="16" textFill="#425c59">
+      <Label layoutX="435.0" layoutY="334.0" text="16" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="487.0" layoutY="410.0" text="17" textFill="#425c59">
+      <Label layoutX="487.0" layoutY="335.0" text="17" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="539.0" layoutY="410.0" text="18" textFill="#425c59">
+      <Label layoutX="539.0" layoutY="335.0" text="18" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="589.0" layoutY="410.0" text="19" textFill="#425c59">
+      <Label layoutX="589.0" layoutY="335.0" text="19" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="639.0" layoutY="410.0" text="20" textFill="#425c59">
+      <Label layoutX="639.0" layoutY="335.0" text="20" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="686.0" layoutY="410.0" text="21" textFill="#425c59">
+      <Label layoutX="686.0" layoutY="335.0" text="21" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="383.0" layoutY="453.0" text="22" textFill="#425c59">
+      <Label layoutX="383.0" layoutY="378.0" text="22" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="435.0" layoutY="452.0" text="23" textFill="#425c59">
+      <Label layoutX="435.0" layoutY="377.0" text="23" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="487.0" layoutY="453.0" text="24" textFill="#425c59">
+      <Label layoutX="487.0" layoutY="378.0" text="24" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="539.0" layoutY="453.0" text="25" textFill="#425c59">
+      <Label layoutX="539.0" layoutY="378.0" text="25" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="589.0" layoutY="453.0" text="26" textFill="#425c59">
+      <Label layoutX="589.0" layoutY="378.0" text="26" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="639.0" layoutY="453.0" text="27" textFill="#425c59">
+      <Label layoutX="639.0" layoutY="378.0" text="27" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="686.0" layoutY="453.0" text="28" textFill="#425c59">
+      <Label layoutX="686.0" layoutY="378.0" text="28" textFill="#425c59">
          <font>
             <Font name="Consolas" size="18.0" />
          </font>
@@ -203,7 +203,7 @@
                <font>
                   <Font name="Agency FB Bold" size="35.0" />
                </font></Label>
-            <Button id="BtnRendezvous" fx:id="BtnRendezvous" mnemonicParsing="false" prefHeight="40.0" prefWidth="224.0" text="Rendez-Vous">
+            <Button id="BtnRendezvous" fx:id="BtnRendezvous" mnemonicParsing="false" prefHeight="40.0" prefWidth="224.0" style="-fx-cursor: pointer;" text="Rendez-Vous">
                <font>
                   <Font name="Agency FB Bold" size="20.0" />
                </font>
@@ -265,5 +265,15 @@
             </Label>
          </children>
       </VBox>
+      <Button layoutX="649.0" layoutY="567.0" mnemonicParsing="false" onAction="#onAjouteSeanceDeSuivi" prefHeight="75.0" prefWidth="167.0" style="-fx-background-color: #0096c9; -fx-border-radius: 5px;" text="Ajouter une Séance de suivi" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+         <font>
+            <Font name="Agency FB Bold" size="20.0" />
+         </font>
+      </Button>
+      <Button layoutX="261.0" layoutY="567.0" mnemonicParsing="false" onAction="#onAjouteAtelier" prefHeight="75.0" prefWidth="167.0" style="-fx-background-color: #0096c9; -fx-border-radius: 5px;" text="Ajouter un Atelier" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+         <font>
+            <Font name="Agency FB Bold" size="20.0" />
+         </font>
+      </Button>
    </children>
 </AnchorPane>

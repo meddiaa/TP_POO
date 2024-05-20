@@ -23,7 +23,7 @@
 .button {
     -fx-text-fill: #ffffff;
     -fx-background-color: #0096c9;
-    -fx-background-color: linear-gradient(to right, transparent 0%, transparent 2%, #0096c9 2%, #0096c9 100%);
+    /*-fx-background-color: linear-gradient(to right, transparent 0%, transparent 2%, #0096c9 2%, #0096c9 100%);*/
     -fx-background-size: 200% 100%;
     -fx-background-position: 1 0;
     -fx-transition: background-color 0.3s;

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="554.0" prefWidth="400.0" style="-fx-background-color: #123;" styleClass="anchor-pane" stylesheets="@style_sheet.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tp.Controllers.AtelierController">
+   <children>
+      <Label fx:id="sinscrire" layoutX="74.0" layoutY="84.0" prefHeight="88.0" prefWidth="241.0" styleClass="label-sinscrire" text="Atelier de groupe" textFill="WHITE">
+         <font>
+            <Font size="35.0" />
+         </font>
+      </Label>
+      <TextField fx:id="textFieldPrenom" layoutX="74.0" layoutY="236.0" prefWidth="250.0" promptText="Heure (HH:MM)" styleClass="text-field-sinscrire" />
+      <Button fx:id="NextButton" layoutX="149.0" layoutY="472.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="100.0" text="Valider" />
+      <Label fx:id="lbl" layoutX="74.0" layoutY="248.0" prefHeight="15.0" prefWidth="242.0" styleClass="label-sinscrire" />
+      <DatePicker layoutX="74.0" layoutY="180.0" prefHeight="38.0" prefWidth="250.0" promptText="Date du Rendez-vous" />
+      <TextField fx:id="textFieldPrenom1" layoutX="74.0" layoutY="291.0" prefWidth="250.0" promptText="Liste des patients (num de dossier)" styleClass="text-field-sinscrire" />
+      <TextField fx:id="textFieldPrenom11" layoutX="74.0" layoutY="339.0" prefWidth="250.0" promptText="Durée" styleClass="text-field-sinscrire" />
+      <TextArea layoutX="75.0" layoutY="393.0" prefHeight="42.0" prefWidth="250.0" promptText="Thématique" />
+   </children>
+</AnchorPane>

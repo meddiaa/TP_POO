@@ -1,18 +1,13 @@
-
 package com.example.tp;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 
-
-
-
-
-public class ConnexionBdd { // just a comment
+public class ConnexionBdd {
     private static final String DB_NAME = "TP_POO";
-    private static final String DB_USER = "oussama";
-    private static final String DB_PASS = "projet2cp";
+    private static final String DB_USER = "root";
+    private static final String DB_PASS = "moh@med18082004";
     private static final String URL = "jdbc:mysql://localhost:3306/" + DB_NAME;
 
     static {
@@ -32,7 +27,7 @@ public class ConnexionBdd { // just a comment
             // Establish the database connection
             dbLink = DriverManager.getConnection(URL, DB_USER, DB_PASS);
         } catch (SQLException e) {
-            System.err.println("Failed to connect to the database in connecion: " + e.getMessage());
+            System.err.println("Failed to connect to the database: " + e.getMessage());
             e.printStackTrace();
         }
 
