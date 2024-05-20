@@ -11,6 +11,7 @@ import java.sql.Connection;
 import java.sql.SQLException;
 import java.time.LocalDate;
 import java.util.ResourceBundle;
+import com.example.tp.Models.Consultation;
 
 public class ConsultationController implements Initializable {
     @FXML
@@ -44,7 +45,8 @@ public class ConsultationController implements Initializable {
             datepicker.setStyle("-fx-border-color: red");
             myChoiceBox.setStyle("-fx-border-color: red");
         } else {
-            addConsultation(datepicker.getValue(), textHeure.getText(), myChoiceBox.getValue(), textnom.getText(), textPrenom.getText(), Integer.parseInt(textAge.getText()));
+            Consultation consultation = new Consultation( textnom.getText(), textPrenom.getText(), datepicker.getValue(), textHeure.getText(), myChoiceBox.getValue());
+            consultation.addConsultation(datepicker.getValue(), textHeure.getText(), myChoiceBox.getValue(), textnom.getText(), textPrenom.getText(), Integer.parseInt(textAge.getText()));
             Success.setText("Ajout avec success");
             textnom.setText("");
             textPrenom.setText("");
@@ -52,29 +54,6 @@ public class ConsultationController implements Initializable {
             textHeure.setText("");
             myChoiceBox.setValue(null);
             datepicker.setValue(null);
-        }
-    }
-    @FXML
-    public void addConsultation(LocalDate date , String heure , String duree , String name , String prenom , int age ) throws SQLException {
-        // connexion a la base de donneé
-        ConnexionBdd connexionBdd = new ConnexionBdd();
-        Connection connectDb = connexionBdd.getConnection();
-        if (connectDb != null) {
-            // insertion des données dans la table users
-            String query = "INSERT INTO consultation (date ,heure, duree, nom ,prenom, age) VALUES (?,?,?,?,?,?)";
-            try {
-                java.sql.PreparedStatement preparedStatement = connectDb.prepareStatement(query);
-                preparedStatement.setDate(1, java.sql.Date.valueOf(date));
-                preparedStatement.setString(2, heure);
-                preparedStatement.setString(3, duree);
-                preparedStatement.setString(4, name);
-                preparedStatement.setString(5, prenom);
-                preparedStatement.setInt(6, age);
-                preparedStatement.executeUpdate();
-            } catch (Exception e) {
-                e.printStackTrace();
-            }
-            connectDb.close();
         }
     }
 }
