@@ -1,5 +1,14 @@
 package com.example.tp.Models;
 
+import com.example.tp.ConnexionBdd;
+import com.example.tp.HelloApplication;
+import javafx.fxml.FXML;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+
 public class Orthophoniste {
     private String nom;
     private String prenom;
@@ -7,6 +16,8 @@ public class Orthophoniste {
     private String numeroDeTelephone;
     private String email;
     private String motDePasse;
+    private String username;
+    //---------------------------------- constructors ----------------------------------
 
     public Orthophoniste(String nom, String prenom, String adresse, String numeroDeTelephone, String email, String motDePasse) {
         this.nom = nom;
@@ -17,8 +28,56 @@ public class Orthophoniste {
         this.motDePasse = motDePasse;
     }
 
-    
-    // getters and setters
+    public Orthophoniste(String username, String password) {
+        this.username = username;
+        this.motDePasse = password;
+    }
+
+
+    //---------------------------------- methods ----------------------------------
+
+    public boolean checkLogin(String username, String password) {
+        boolean loginSuccessful = false;
+        try {
+            // établissement de la connexion avec la BDD TP_POO
+            ConnexionBdd connexionBdd = new ConnexionBdd();
+            Connection connectDb = connexionBdd.getConnection();
+
+            if (connectDb != null) {
+                String query = "SELECT * FROM users WHERE username = ?";
+                PreparedStatement preparedStatement = connectDb.prepareStatement(query);
+                preparedStatement.setString(1, username);
+
+                ResultSet resultSet = preparedStatement.executeQuery();
+
+                while (resultSet.next()) {
+                    String storedPassword = resultSet.getString("password"); // récupération du mot de passe de la BDD
+
+                    if (password.equals(storedPassword)) { // garantir que les majuscule et les miniscules sont different
+                        loginSuccessful = true;
+                        HelloApplication.currentOrthophoniste = new Orthophoniste(username,password);
+                        break;
+                    }
+                }
+
+                resultSet.close();
+                preparedStatement.close();
+                connectDb.close();
+
+            } else {
+                System.err.println("Failed to connect to the database.");
+            }
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
+
+        return loginSuccessful;
+    }
+
+
+    // ---------------------------------- getters and setters ----------------------------------
+
+
     public String getNom() {
         return nom;
     }
