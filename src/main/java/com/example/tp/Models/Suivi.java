@@ -1,8 +1,61 @@
 package com.example.tp.Models;
 
-public class Suivi extends Rdv{
-    private Patient patient;
-    private boolean enLigne; // vrai si en ligne faux si présentiel
+import java.time.LocalDate;
 
-    private static int duree = 60;
+public class Suivi {
+    private String nom;
+    private String prenom;
+    private LocalDate date;
+    private String heure;
+    private String type;
+
+    public Suivi(String nom, String prenom, LocalDate date, String heure, String type) {
+        this.nom = nom;
+        this.prenom = prenom;
+        this.date = date;
+        this.heure = heure;
+        this.type = type;
+    }
+
+    // Getters and Setters
+
+    public String getNom() {
+        return nom;
+    }
+
+    public void setNom(String nom) {
+        this.nom = nom;
+    }
+
+    public String getPrenom() {
+        return prenom;
+    }
+
+    public void setPrenom(String prenom) {
+        this.prenom = prenom;
+    }
+
+    public LocalDate getDate() {
+        return date;
+    }
+
+    public void setDate(LocalDate date) {
+        this.date = date;
+    }
+
+    public String getHeure() {
+        return heure;
+    }
+
+    public void setHeure(String heure) {
+        this.heure = heure;
+    }
+
+    public String getType() {
+        return type;
+    }
+
+    public void setType(String type) {
+        this.type = type;
+    }
 }
