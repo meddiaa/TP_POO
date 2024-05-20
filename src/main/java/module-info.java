@@ -1,4 +1,5 @@
 module com.example.tp {
+    opens com.example.tp.Models to javafx.base;
     requires javafx.controls;
     requires javafx.fxml;
     requires java.sql;

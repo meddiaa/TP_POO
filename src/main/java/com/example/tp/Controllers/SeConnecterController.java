@@ -24,7 +24,9 @@ import java.sql.SQLException;
 import java.util.Objects;
 
 
+
 public class SeConnecterController {
+
 
     @FXML
     private TextField username;
@@ -40,7 +42,7 @@ public class SeConnecterController {
     private Parent root;
 
     @FXML
-    public boolean checkLogin(String username , String password){
+    public boolean checkLogin(String username, String password) {
         boolean loginSuccessful = false;
         try {
             // établissement de la connexion avec la BDD TP_POO
@@ -59,6 +61,7 @@ public class SeConnecterController {
 
                     if (password.equals(storedPassword)) { // garantir que les majuscule et les miniscules sont different
                         loginSuccessful = true;
+
                         break;
                     }
                 }
@@ -78,7 +81,6 @@ public class SeConnecterController {
     }
 
 
-
     @FXML
     public void onConnectButtonClick(ActionEvent event) {
         String enteredUsername = username.getText().trim(); // superession des espaces avant et apres
@@ -96,6 +98,17 @@ public class SeConnecterController {
             password.setStyle("-fx-border-color: red;");
             username.setText("");
             password.setText("");
+        } else {
+            try {
+                FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/Menu.fxml"));
+                Parent root = loader.load();
+                Scene newScene = new Scene(root);
+                Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+                stage.setScene(newScene);
+                stage.show();
+            } catch (IOException e) {
+                e.printStackTrace(); // Gérer les éventuelles erreurs de chargement du FXML
+            }
         }
 
 
@@ -120,8 +133,6 @@ public class SeConnecterController {
         stage.setScene(scene);
         stage.showAndWait(); // Use showAndWait() if you want the new stage to be modal
     }
-
-
 
 
 }
