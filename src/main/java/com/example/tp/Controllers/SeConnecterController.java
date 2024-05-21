@@ -19,11 +19,8 @@ import javafx.stage.Modality;
 import javafx.stage.Stage;
 
 import java.io.IOException;
-import com.example.tp.Models.Orthophoniste;
-import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.ResultSet;
-import java.sql.SQLException;
+import static com.example.tp.HelloApplication.currentOrthophoniste;
+import com.example.tp.Controllers.MenuController;
 
 
 
@@ -59,16 +56,10 @@ public class SeConnecterController {
             username.setText("");
             password.setText("");
         } else {
-            try {
-                FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/Menu.fxml"));
-                Parent root = loader.load();
-                Scene newScene = new Scene(root);
-                Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
-                stage.setScene(newScene);
-                stage.show();
-            } catch (IOException e) {
-                e.printStackTrace(); // Gérer les éventuelles erreurs de chargement du FXML
-            }
+            currentOrthophoniste.setUsername(enteredUsername);
+            currentOrthophoniste.setMotDePasse(enteredPassword);
+            MenuController menuController = new MenuController();
+            menuController.init(event, "Dr. "+enteredUsername);
         }
 
 
@@ -93,6 +84,4 @@ public class SeConnecterController {
         stage.setScene(scene);
         stage.showAndWait(); // Use showAndWait() if you want the new stage to be modal
     }
-
-
 }

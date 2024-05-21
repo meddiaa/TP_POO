@@ -28,7 +28,7 @@ public class ConsultationController implements Initializable {
     Label Success;
     @FXML
     private ComboBox<String> myChoiceBox;
-    private String[] types = {"1h:30 (adulte)", "2h:30 (enfant)"};
+    private final String[] types = {"1h:30 (adulte)", "2h:30 (enfant)"};
 
     @Override
     public void initialize(URL arg0, ResourceBundle arg1) {
