@@ -34,7 +34,7 @@ public class SeanceDeSuiviController implements Initializable {
         myChoiceBox.getItems().addAll(types);
     }
     @FXML
-    public void onInsere(ActionEvent event) throws SQLException {
+    public void onAjouteSuivi(ActionEvent event) throws SQLException {
         if (textNumDoss.getText().isEmpty() || textDuree.getText().isEmpty() || textHeure.getText().isEmpty() || datepicker.getValue() == null || myChoiceBox.getValue() == null ) {
             textNumDoss.setStyle("-fx-border-color: red");
             textDuree.setStyle("-fx-border-color: red");

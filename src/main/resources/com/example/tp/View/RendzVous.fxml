@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tp.Controllers.RendezVousController">
+   <children>
+      <TabPane fx:id="rendezVous" layoutX="10.0" layoutY="10.0" prefHeight="700.0" prefWidth="800.0" stylesheets="@MainMenuStyle.css" tabClosingPolicy="UNAVAILABLE" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <tabs>
+            <Tab text="Consultation">
+               <content>
+                  <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <GridPane layoutX="73.0" layoutY="112.0" prefHeight="366.0" prefWidth="654.0">
+                           <columnConstraints>
+                              <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                              <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                           </columnConstraints>
+                           <rowConstraints>
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+                           </rowConstraints>
+                           <children>
+                              <DatePicker fx:id="datePickerConsultation" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="La date" />
+                              <TextField fx:id="HeureConsultation" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Heure (HH:MM)" GridPane.columnIndex="1" />
+                              <ComboBox fx:id="Durée" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Durée" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                              <TextField fx:id="NomConsultation" layoutX="351.0" layoutY="56.0" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Nom" GridPane.rowIndex="1" />
+                              <TextField fx:id="PrenomConsultation" layoutX="351.0" layoutY="56.0" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Prénom" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                              <TextField fx:id="Age" layoutX="351.0" layoutY="56.0" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Age" GridPane.rowIndex="2" />
+                           </children>
+                        </GridPane>
+                        <Button fx:id="ButtonValiderConsultaion" layoutX="350.0" layoutY="528.0" maxHeight="30.0" maxWidth="100.0" minHeight="30.0" minWidth="100.0" mnemonicParsing="false" onAction="#onAjoutConsultation" prefHeight="30.0" prefWidth="100.0" text="Valider" />
+                        <Label fx:id="MessageLabel" disable="true" layoutX="300.0" layoutY="58.0" prefHeight="30.0" prefWidth="200.0" style="-fx-text-fill: black;" textAlignment="CENTER">
+                           <font>
+                              <Font name="Agency FB" size="22.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </AnchorPane>
+               </content>
+            </Tab>
+            <Tab text="Séance de suivi">
+               <content>
+                  <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <GridPane layoutX="73.0" layoutY="98.0" prefHeight="366.0" prefWidth="654.0">
+                           <columnConstraints>
+                              <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                              <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                           </columnConstraints>
+                           <rowConstraints>
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+                           </rowConstraints>
+                           <children>
+                              <DatePicker fx:id="datePickerSuivi" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Date" />
+                              <TextField fx:id="HeureSuivi" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Heure" GridPane.columnIndex="1" />
+                              <TextField fx:id="NumDossier" layoutX="351.0" layoutY="56.0" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Numéro de dossier" GridPane.rowIndex="1" />
+                              <TextField fx:id="Duree" layoutX="351.0" layoutY="56.0" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Durée" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                           </children>
+                        </GridPane>
+                        <VBox alignment="CENTER" layoutX="208.0" layoutY="429.0" prefHeight="200.0" prefWidth="368.0" spacing="100.0">
+                           <children>
+                              <ComboBox fx:id="type" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Type" />
+                              <Button fx:id="ButtonValidersuivi" mnemonicParsing="false" onAction="#onAjouteSuivi" prefHeight="30.0" prefWidth="100.0" text="Valider" />
+                           </children>
+                        </VBox>
+                        <Label fx:id="LabelSuivi" disable="true" layoutX="296.0" layoutY="58.0" prefHeight="15.0" prefWidth="186.0" style="-fx-text-fill: black;">
+                           <font>
+                              <Font name="Agency FB" size="22.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </AnchorPane>
+               </content>
+            </Tab>
+            <Tab text="Atelier">
+               <content>
+                  <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <GridPane layoutX="73.0" layoutY="35.0" prefHeight="366.0" prefWidth="654.0">
+                           <columnConstraints>
+                              <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                              <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                           </columnConstraints>
+                           <rowConstraints>
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+                           </rowConstraints>
+                           <children>
+                              <DatePicker fx:id="datePickerAtelier" prefHeight="30.0" prefWidth="300.0" promptText="Date" />
+                              <TextField fx:id="HeureAtelier" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Heure (HH:MM)" GridPane.columnIndex="1" />
+                              <TextArea fx:id="Thématique" maxHeight="70.0" maxWidth="300.0" minHeight="70.0" minWidth="300.0" prefHeight="70.0" prefWidth="300.0" promptText="Thématique" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                              <TextField fx:id="DuréeAtelier" layoutX="337.0" layoutY="56.0" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Durée" GridPane.rowIndex="1" />
+                           </children>
+                        </GridPane>
+                        <ListView fx:id="listView" layoutX="73.0" layoutY="364.0" prefHeight="103.0" prefWidth="654.0" />
+                        <Button fx:id="ButtonValiderAtelier" layoutX="357.0" layoutY="612.0" maxHeight="30.0" maxWidth="100.0" minHeight="30.0" minWidth="100.0" mnemonicParsing="false" onAction="#onAjouteAtelier" prefHeight="30.0" prefWidth="100.0" text="Valider" />
+                        <Label fx:id="LabelAtelier" disable="true" layoutX="231.0" layoutY="21.0" prefHeight="27.0" prefWidth="350.0" style="-fx-text-fill: black;">
+                           <font>
+                              <Font name="Agency FB" size="22.0" />
+                           </font>
+                        </Label>
+                        <ListView fx:id="listViewSelectedPatients" layoutX="73.0" layoutY="499.0" prefHeight="88.0" prefWidth="654.0" />
+                        <Button layoutX="73.0" layoutY="467.0" mnemonicParsing="false" onAction="#onAjouterPatientToAtelier" prefHeight="14.0" prefWidth="14.0" text="+" />
+                        <Button layoutX="104.0" layoutY="467.0" mnemonicParsing="false" onAction="#onRemoveButtonClicked" text="-" />
+                     </children>
+                  </AnchorPane>
+               </content>
+            </Tab>
+         </tabs>
+      </TabPane>
+   </children>
+</AnchorPane>

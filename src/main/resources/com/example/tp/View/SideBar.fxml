@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane maxHeight="700.0" maxWidth="1000.0" minHeight="700.0" minWidth="1000.0" prefHeight="700.0" prefWidth="1000.0" stylesheets="@MainMenuStyle.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tp.Controllers.SideBarController">
+   <children>
+      <BorderPane fx:id="bp" layoutX="193.0" layoutY="94.0" prefHeight="700.0" prefWidth="1000.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <left>
+            <AnchorPane prefHeight="200.0" prefWidth="200.0" styleClass="anchorPane" BorderPane.alignment="CENTER">
+               <children>
+                  <VBox layoutX="62.0" layoutY="54.0" prefHeight="700.0" prefWidth="200.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                     <children>
+                        <AnchorPane prefHeight="200.0" prefWidth="200.0">
+                           <children>
+                              <ImageView fitHeight="57.0" fitWidth="65.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../../../Icons/user.png" />
+                                 </image>
+                              </ImageView>
+                              <Label fx:id="userLabel" layoutX="84.0" layoutY="35.0" prefHeight="15.0" prefWidth="93.0" text="Label" />
+                           </children>
+                        </AnchorPane>
+                        <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0" spacing="15.0">
+                           <children>
+                              <Button fx:id="ButtonRendzVous" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" onAction="#onRDVClick" prefWidth="200.0" styleClass="sideBar-buttons" text="Rendez-vous" />
+                              <Button fx:id="ButtonDossier" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" onAction="#onDossiersClick" prefWidth="200.0" styleClass="sideBar-buttons" text="Dossiers" />
+                              <Button fx:id="ButtonTests" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" prefWidth="200.0" styleClass="sideBar-buttons" text="Tests et anamèses" />
+                              <Button fx:id="ButtonStats" layoutX="10.0" layoutY="136.0" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" prefWidth="200.0" styleClass="sideBar-buttons" text="Statistiques" />
+                              <Button fx:id="ButtonAcc" layoutX="10.0" layoutY="157.0" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" onAction="#onAccClick" prefWidth="200.0" styleClass="sideBar-buttons" text="Accueil" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" layoutX="10.0" layoutY="210.0" prefHeight="200.0" prefWidth="100.0" spacing="15.0">
+                           <children>
+                              <Button fx:id="ButtonPara" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" prefWidth="200.0" styleClass="sideBar-buttons" text="Paramètres" />
+                              <Button fx:id="ButtonDeconnecter" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" prefWidth="200.0" styleClass="sideBar-buttons" text="Se déconnecter" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </VBox>
+               </children>
+            </AnchorPane>
+         </left>
+      </BorderPane>
+   </children>
+</AnchorPane>
