@@ -98,3 +98,74 @@
     -fx-text-fill: white;
     -fx-cursor: hand;
 }
+
+
+.button-afficher{
+    -fx-background-color : transparent;
+    -fx-font-family: "Montserrat SemiBold";
+    -fx-font-size: 15px;
+    -fx-text-fill: black;
+    -fx-background-radius: 2em;
+    -fx-border-radius: 1em;
+    -fx-border-color: #2D75E8;
+    -fx-border-width: 2;
+    -fx-cursor: hand;
+}
+
+.button-afficher:hover{
+    -fx-background-color : #2D75E8;
+    -fx-text-fill: white;
+}
+
+.label-main-title{
+    -fx-font-family: "Montserrat SemiBold";
+    -fx-font-size: 55px;
+    -fx-text-fill: black;
+
+}
+
+.button-modifier{
+    -fx-background-color : transparent;
+    -fx-font-family: "Montserrat SemiBold";
+    -fx-font-size: 15px;
+    -fx-text-fill: black;
+    -fx-background-radius: 2em;
+    -fx-border-radius: 1em;
+    /*border color green*/
+    -fx-border-color: #35c735;
+    -fx-border-width: 2;
+    -fx-cursor: hand;
+}
+
+.button-modifier:hover{
+    -fx-background-color : #35c735;
+    -fx-text-fill: white;
+}
+
+.button-supprimer{
+    -fx-background-color : transparent;
+    -fx-font-family: "Montserrat SemiBold";
+    -fx-font-size: 15px;
+    -fx-text-fill: black;
+    -fx-background-radius: 2em;
+    -fx-border-radius: 1em;
+    /*border color red*/
+    -fx-border-color: #e83535;
+    -fx-border-width: 2;
+    -fx-cursor: hand;
+}
+
+.button-supprimer:hover{
+    -fx-background-color : #e83535;
+    -fx-text-fill: white;
+}
+
+.table-view{
+    -fx-background-color: transparent;
+    -fx-font-size: 14px;
+    -fx-font-family: "Montserrat SemiBold";
+    -fx-text-fill: black;
+
+}
+
+

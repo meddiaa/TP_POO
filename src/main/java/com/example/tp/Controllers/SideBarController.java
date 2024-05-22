@@ -42,8 +42,10 @@ public class SideBarController {
         this.userLabel.setText(user);
     }
 
-    public void onDossiersClick(ActionEvent event) {
-        // Handle Dossiers click event
+    public void onDossiersClick(ActionEvent event) throws IOException {
+        Parent root = null;
+        root = FXMLLoader.load(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/Dossiers.fxml")));
+        bp.setCenter(root);
     }
 
     @FXML
@@ -54,7 +56,7 @@ public class SideBarController {
     }
 
     public void onAccClick(ActionEvent event) throws IOException {
-       // load the MainMenu again and set the user name
+       // load the MainMenu again and set the username
          FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/MainMenu.fxml"));
             Parent root = loader.load();
             MenuController controller = loader.getController();
