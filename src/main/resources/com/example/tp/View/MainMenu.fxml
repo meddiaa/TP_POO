@@ -46,7 +46,7 @@
                 <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
               </rowConstraints>
                <children>
-                  <Button fx:id="ButtonRendezVous" contentDisplay="TOP" maxHeight="150.0" maxWidth="200.0" minHeight="150.0" minWidth="200.0" mnemonicParsing="false" prefHeight="150.0" prefWidth="200.0" text="Rendez-vous">
+                  <Button fx:id="ButtonRendezVous" contentDisplay="TOP" maxHeight="150.0" maxWidth="200.0" minHeight="150.0" minWidth="200.0" mnemonicParsing="false" onAction="#onAfficheRendezVous" prefHeight="150.0" prefWidth="200.0" text="Rendez-vous">
                      <graphic>
                         <ImageView fitHeight="100.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
                            <image>
