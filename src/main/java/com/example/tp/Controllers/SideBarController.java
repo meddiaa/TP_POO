@@ -54,6 +54,12 @@ public class SideBarController {
        root = FXMLLoader.load(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/RendzVous.fxml")));
        bp.setCenter(root);
     }
+    @FXML
+    public void onTestClick(ActionEvent event) throws IOException {
+        Parent root = null;
+        root = FXMLLoader.load(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/Bilans.fxml")));
+        bp.setCenter(root);
+    }
 
     public void onAccClick(ActionEvent event) throws IOException {
        // load the MainMenu again and set the username
