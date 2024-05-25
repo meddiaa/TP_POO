@@ -46,14 +46,18 @@
                 <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
               </rowConstraints>
                <children>
+<<<<<<< HEAD
                   <Button fx:id="ButtonRendezVous" contentDisplay="TOP" maxHeight="150.0" maxWidth="200.0" minHeight="150.0" minWidth="200.0" mnemonicParsing="false" onAction="#onAfficheRendezVous" prefHeight="150.0" prefWidth="200.0" text="Rendez-vous">
+=======
+                  <Button fx:id="ButtonRendezVous" contentDisplay="TOP" maxHeight="150.0" maxWidth="200.0" minHeight="150.0" minWidth="200.0" mnemonicParsing="false" onAction="#onRdvClick" prefHeight="150.0" prefWidth="200.0" text="Rendez-vous">
+>>>>>>> 787c0d4d753b8d1ebdb35accddf03bdbddbc929c
                      <graphic>
-                        <ImageView fitHeight="100.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView fx:id="Rdvbutton" fitHeight="100.0" fitWidth="150.0" onDragDetected="#onRdvClick" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@../../../../Icons/deadline.png" />
                            </image></ImageView>
                      </graphic></Button>
-                  <Button fx:id="ButtonDossiers" contentDisplay="TOP" layoutX="77.0" layoutY="60.0" maxHeight="150.0" maxWidth="200.0" minHeight="150.0" minWidth="200.0" mnemonicParsing="false" prefHeight="150.0" prefWidth="200.0" text="Dossiers" GridPane.columnIndex="1">
+                  <Button fx:id="ButtonDossiers" contentDisplay="TOP" layoutX="77.0" layoutY="60.0" maxHeight="150.0" maxWidth="200.0" minHeight="150.0" minWidth="200.0" mnemonicParsing="false" onAction="#onDossierClick" prefHeight="150.0" prefWidth="200.0" text="Dossiers" GridPane.columnIndex="1">
                      <graphic>
                         <ImageView fitHeight="100.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
                            <image>
@@ -71,9 +75,9 @@
                         </ImageView>
                      </graphic>
                   </Button>
-                  <Button fx:id="ButtonPara" contentDisplay="TOP" layoutX="77.0" layoutY="60.0" maxHeight="150.0" maxWidth="200.0" minHeight="150.0" minWidth="200.0" mnemonicParsing="false" prefHeight="150.0" prefWidth="200.0" text="Paramètres" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                  <Button fx:id="ButtonPara" contentDisplay="TOP" layoutX="77.0" layoutY="60.0" maxHeight="150.0" maxWidth="200.0" minHeight="150.0" minWidth="200.0" mnemonicParsing="false" onAction="#onParamClick" prefHeight="150.0" prefWidth="200.0" text="Paramètres" GridPane.columnIndex="1" GridPane.rowIndex="1">
                      <graphic>
-                        <ImageView fitHeight="100.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView fx:id="buttonParam" fitHeight="100.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@../../../../Icons/setting.png" />
                            </image>
@@ -89,7 +93,7 @@
                         </ImageView>
                      </graphic>
                   </Button>
-                  <Button contentDisplay="TOP" layoutX="77.0" layoutY="60.0" maxHeight="150.0" maxWidth="200.0" minHeight="150.0" minWidth="200.0" mnemonicParsing="false" prefHeight="150.0" prefWidth="200.0" text="Statistiques" GridPane.rowIndex="1">
+                  <Button fx:id="statsbutton" contentDisplay="TOP" layoutX="77.0" layoutY="60.0" maxHeight="150.0" maxWidth="200.0" minHeight="150.0" minWidth="200.0" mnemonicParsing="false" onAction="#onStatsClick" prefHeight="150.0" prefWidth="200.0" text="Statistiques" GridPane.rowIndex="1">
                      <graphic>
                         <ImageView fx:id="ButtonStats" fitHeight="100.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
                            <image>

@@ -52,13 +52,7 @@ public class SideBarController {
     public void onRDVClick(ActionEvent event) throws IOException {
        Parent root = null;
        root = FXMLLoader.load(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/RendzVous.fxml")));
-       bp.setCenter(root);
-    }
-    @FXML
-    public void onTestClick(ActionEvent event) throws IOException {
-        Parent root = null;
-        root = FXMLLoader.load(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/Bilans.fxml")));
-        bp.setCenter(root);
+       this.bp.setCenter(root);
     }
 
     public void onAccClick(ActionEvent event) throws IOException {
@@ -70,6 +64,28 @@ public class SideBarController {
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
             stage.setScene(newScene);
             stage.show();
+    }
+
+    public void onLogoutClick(ActionEvent event) throws IOException {
+        // load the MainMenu again and set the username
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/SeConnecter.fxml"));
+        Parent root = loader.load();
+        Scene newScene = new Scene(root);
+        Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        stage.setScene(newScene);
+        stage.show();
+    }
+
+    public void onStatsClicked(ActionEvent event) throws IOException {
+        Parent root = null;
+        root = FXMLLoader.load(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/Stats.fxml")));
+        this.bp.setCenter(root);
+    }
+
+    public void onParamClicked(ActionEvent event) throws IOException {
+        Parent root = null;
+        root = FXMLLoader.load(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/Param.fxml")));
+        this.bp.setCenter(root);
     }
 
 

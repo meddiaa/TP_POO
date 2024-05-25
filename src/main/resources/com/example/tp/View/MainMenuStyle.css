@@ -168,4 +168,10 @@
 
 }
 
+.title-2{
+    -fx-font-family: "Montserrat SemiBold";
+    -fx-font-size: 40px;
+    -fx-text-fill: black;
+}
+
 

@@ -1,0 +1,35 @@
+#pieChart {
+    -fx-background-color: transparent;
+}
+#pieChart .chart-legend-item {
+    -fx-text-fill: black;
+}
+#pieChart .chart-pie-label {
+    -fx-text-fill: black;
+}
+#pieChart .chart-pie-tooltip {
+    -fx-background-color: rgba(255, 255, 255, 0.8);
+    -fx-text-fill: #333333;
+    -fx-font-size: 12px;
+}
+#pieChart .default-color0.chart-pie {
+    -fx-pie-color: #4b88e8;
+}
+#pieChart .default-color1.chart-pie {
+    -fx-pie-color: pink;
+}
+#lineChart .chart-title {
+    -fx-text-fill: black;
+}
+#lineChart .axis-label {
+    -fx-text-fill: black;
+}
+#lineChart .axis-tick-mark {
+    -fx-stroke: black;
+}
+#lineChart .chart-legend {
+    -fx-text-fill: black; /
+}
+#lineChart .chart-series-line {
+    -fx-stroke: #4b88e8 ;
+}

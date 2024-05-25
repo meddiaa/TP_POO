@@ -1,22 +1,32 @@
 package com.example.tp.Models;
 import java.time.LocalDate;
-import java.time.LocalTime;
+
 public abstract class Rdv {
         private LocalDate date;
-        private LocalTime heure;
-        private static int duree;
+        private String heure;
+        private  String duree;
         private String observation;
 
 
+
+
+        public Rdv(LocalDate date, String heure, String duree, String observation) {
+            this.date = date;
+            this.heure = heure;
+            this.duree = duree;
+            this.observation = observation;
+        }
+
+        public Rdv(){}
         public LocalDate getDate() {
             return date;
         }
 
-        public LocalTime getHeure() {
+        public String getHeure() {
             return heure;
         }
 
-        public  int getDuree() {
+        public String getDuree() {
             return duree;
         }
 
@@ -28,7 +38,7 @@ public abstract class Rdv {
             this.date = date;
         }
 
-        public void setHeure(LocalTime heure) {
+        public void setHeure(String heure) {
             this.heure = heure;
         }
 

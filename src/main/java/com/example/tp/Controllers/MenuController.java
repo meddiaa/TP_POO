@@ -1,6 +1,7 @@
 
 package com.example.tp.Controllers;
 
+import com.example.tp.HelloApplication;
 import com.example.tp.Models.Orthophoniste;
 import javafx.event.ActionEvent;
 import javafx.event.Event;
@@ -10,11 +11,14 @@ import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Label;
+import javafx.scene.layout.AnchorPane;
+import javafx.scene.layout.BorderPane;
 import javafx.stage.Modality;
 import javafx.stage.Stage;
-
+import com.example.tp.Controllers.SideBarController;
 
 import java.io.IOException;
+import java.util.Objects;
 
 import static com.example.tp.HelloApplication.currentOrthophoniste;
 
@@ -44,6 +48,18 @@ public class MenuController {
         this.LabelNomUtilisateur.setText(user);
     }
 
+    @FXML
+    public void onRdvClick(ActionEvent event) throws IOException {
+        // load the side bar menu
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/SideBar.fxml"));
+        Parent root = loader.load();
+        Scene newScene = new Scene(root);
+        Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        stage.setScene(newScene);
+        SideBarController controller = loader.getController();
+        controller.onRDVClick(event);
+        stage.show();
+    }
 
     public void onAfficheRendezVous(ActionEvent event)
     {
@@ -59,4 +75,46 @@ public class MenuController {
         }
     }
 
+
+    @FXML
+    public void onDossierClick(ActionEvent event) throws IOException {
+        // load the side bar menu
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/SideBar.fxml"));
+        Parent root = loader.load();
+        Scene newScene = new Scene(root);
+        Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        stage.setScene(newScene);
+        SideBarController controller = loader.getController();
+        controller.onDossiersClick(event);
+        stage.show();
+
+    }
+
+    @FXML
+    public void onParamClick(ActionEvent event) throws IOException {
+        // load the side bar menu
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/SideBar.fxml"));
+        Parent root = loader.load();
+        Scene newScene = new Scene(root);
+        Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        stage.setScene(newScene);
+        SideBarController controller = loader.getController();
+        controller.onParamClicked(event);
+        stage.show();
+
+    }
+
+    @FXML
+    public void onStatsClick(ActionEvent event) throws IOException {
+        // load the side bar menu
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/SideBar.fxml"));
+        Parent root = loader.load();
+        Scene newScene = new Scene(root);
+        Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        stage.setScene(newScene);
+        SideBarController controller = loader.getController();
+        controller.onStatsClicked(event);
+        stage.show();
+
+    }
 }
