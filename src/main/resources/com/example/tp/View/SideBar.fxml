@@ -31,14 +31,14 @@
                               <Button fx:id="ButtonRendzVous" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" onAction="#onRDVClick" prefWidth="200.0" styleClass="sideBar-buttons" text="Rendez-vous" />
                               <Button fx:id="ButtonDossier" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" onAction="#onDossiersClick" prefWidth="200.0" styleClass="sideBar-buttons" text="Dossiers" />
                               <Button fx:id="ButtonTests" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" prefWidth="200.0" styleClass="sideBar-buttons" text="Tests et anamèses" />
-                              <Button fx:id="ButtonStats" layoutX="10.0" layoutY="136.0" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" prefWidth="200.0" styleClass="sideBar-buttons" text="Statistiques" />
+                              <Button fx:id="ButtonStats" layoutX="10.0" layoutY="136.0" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" onAction="#onStatsClicked" prefWidth="200.0" styleClass="sideBar-buttons" text="Statistiques" />
                               <Button fx:id="ButtonAcc" layoutX="10.0" layoutY="157.0" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" onAction="#onAccClick" prefWidth="200.0" styleClass="sideBar-buttons" text="Accueil" />
                            </children>
                         </VBox>
                         <VBox alignment="CENTER" layoutX="10.0" layoutY="210.0" prefHeight="200.0" prefWidth="100.0" spacing="15.0">
                            <children>
-                              <Button fx:id="ButtonPara" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" prefWidth="200.0" styleClass="sideBar-buttons" text="Paramètres" />
-                              <Button fx:id="ButtonDeconnecter" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" prefWidth="200.0" styleClass="sideBar-buttons" text="Se déconnecter" />
+                              <Button fx:id="ButtonPara" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" onAction="#onParamClicked" prefWidth="200.0" styleClass="sideBar-buttons" text="Paramètres" />
+                              <Button fx:id="ButtonDeconnecter" maxWidth="200.0" minWidth="200.0" mnemonicParsing="false" onAction="#onLogoutClick" prefWidth="200.0" styleClass="sideBar-buttons" text="Se déconnecter" />
                            </children>
                         </VBox>
                      </children>

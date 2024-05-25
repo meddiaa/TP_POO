@@ -107,7 +107,7 @@ public class RendezVousController implements Initializable {
         }
     }
 
-    private boolean patientExists(int numDossier) {
+    public boolean patientExists(int numDossier) {
         ConnexionBdd connexionBdd = new ConnexionBdd();
         Connection connectDb = connexionBdd.getConnection();
         String query = "SELECT COUNT(*) FROM patients WHERE id_patient = ?";
@@ -138,6 +138,14 @@ public class RendezVousController implements Initializable {
                 Suivi suivi = new Suivi(datePickerSuivi.getValue(), HeureSuivi.getText(), type.getValue());
                 suivi.addSeanceSuivi(datePickerSuivi.getValue(), HeureSuivi.getText(), Duree.getText(), numDossier, type.getValue());
                 LabelSuivi.setText("Ajout avec succès");
+                String query = "insert into patient_dossier values (?,?)";
+                ConnexionBdd connexionBdd = new ConnexionBdd();
+                Connection connectDb = connexionBdd.getConnection();
+                try (PreparedStatement preparedStatement = connectDb.prepareStatement(query)) {
+                    preparedStatement.setInt(1, numDossier);
+                    preparedStatement.setInt(2, numDossier);
+                    preparedStatement.executeUpdate();
+                }
                 NumDossier.setText("");
                 Duree.setText("");
                 HeureSuivi.setText("");

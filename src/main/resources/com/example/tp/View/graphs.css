@@ -1,0 +1,54 @@
+.chart {
+    -fx-background-color: white;
+}
+
+.chart-plot-background {
+    -fx-background-color: white;
+}
+
+.chart-legend {
+    -fx-background-color: white;
+    -fx-text-fill: #123;
+}
+
+.chart-title {
+    -fx-text-fill: #123;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.chart-series-line {
+    -fx-stroke: #123;
+    -fx-stroke-width: 2px;
+}
+
+.chart-line-symbol {
+    -fx-background-color: #123, white;
+    -fx-background-insets: 0, 2;
+    -fx-background-radius: 5px;
+    -fx-padding: 5px;
+}
+
+.axis {
+    -fx-tick-label-fill: #123;
+    -fx-label-fill: #123;
+}
+
+.axis-label {
+    -fx-text-fill: #123;
+}
+
+
+.chart-pie {
+    -fx-background-color: #FFFFFF; /* White background */
+}
+
+.chart-pie-label {
+    -fx-text-fill: #123; /* Dark blue text color */
+}
+
+.chart-pie-tooltip {
+    -fx-background-color: #123; /* Dark blue tooltip background */
+    -fx-text-fill: #FFFFFF; /* White text color */
+    -fx-font-size: 12px;
+}

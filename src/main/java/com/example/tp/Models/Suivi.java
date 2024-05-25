@@ -3,10 +3,14 @@ package com.example.tp.Models;
 import com.example.tp.ConnexionBdd;
 
 import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
 
-public class Suivi {
+public class Suivi extends Rdv{
     private String nom;
     private String prenom;
     private LocalDate date;
@@ -26,6 +30,16 @@ public class Suivi {
         this.date = date;
         this.heure = heure;
         this.duree = duree;
+    }
+
+    public Suivi(LocalDate date , String heure){
+        this.date = date;
+        this.heure = heure;
+        this.type = "Séance de suivi";
+    }
+
+    public Suivi(){
+        this.type = "Séance de suivi";
     }
 
     //-----------------functions-----------------
@@ -50,6 +64,70 @@ public class Suivi {
             connectDb.close();
         }
     }
+
+
+
+    public List<Suivi> getSuiviOfPatient(int idPatient) throws SQLException {
+        ArrayList<Suivi> suivis = new ArrayList<>();
+        ConnexionBdd connexionBdd = new ConnexionBdd();
+        Connection connectDb = connexionBdd.getConnection();
+
+        if (connectDb != null) {
+            // Query to get the date and time from seancesuivi table
+            String query = "SELECT date, heure FROM seancesuivie WHERE id_seancesuivi = ?";
+
+            try (PreparedStatement preparedStatement = connectDb.prepareStatement(query)) {
+                preparedStatement.setInt(1, idPatient);
+                try (ResultSet rs = preparedStatement.executeQuery()) {
+                    while (rs.next()) {
+                        suivis.add(new Suivi(
+                                rs.getDate("date").toLocalDate(),
+                                rs.getString("heure")
+                        ));
+                    }
+                }
+            } catch (SQLException e) {
+                e.printStackTrace();
+            } finally {
+                try {
+                    if (!connectDb.isClosed()) {
+                        connectDb.close();
+                    }
+                } catch (SQLException e) {
+                    e.printStackTrace();
+                }
+            }
+        }
+        return suivis;
+    }
+
+
+
+    public int getPatientId(String nom , String prenom) throws SQLException {
+        int id = 0;
+        ConnexionBdd connexionBdd = new ConnexionBdd();
+        Connection connectDb = connexionBdd.getConnection();
+        if (connectDb != null) {
+            String query = "SELECT id_patient FROM patients WHERE nom = ? AND prenom = ?";
+            try (PreparedStatement preparedStatement = connectDb.prepareStatement(query)) {
+                preparedStatement.setString(1, nom);
+                preparedStatement.setString(2, prenom);
+                try (ResultSet rs = preparedStatement.executeQuery()) {
+                    while (rs.next()) {
+                        id = rs.getInt("id_patient");
+                    }
+                }
+            } catch (SQLException e) {
+                e.printStackTrace();
+            } finally {
+                if (!connectDb.isClosed()) {
+                    connectDb.close();
+                }
+            }
+        }
+        return id;
+    }
+
 
     // Getters and Setters
 
