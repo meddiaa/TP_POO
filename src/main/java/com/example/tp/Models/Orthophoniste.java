@@ -2,12 +2,14 @@ package com.example.tp.Models;
 
 import com.example.tp.ConnexionBdd;
 import com.example.tp.HelloApplication;
-import javafx.fxml.FXML;
+import javafx.collections.FXCollections;
+import javafx.collections.ObservableList;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.util.List;
 
 public class Orthophoniste {
     private String nom;
@@ -31,6 +33,17 @@ public class Orthophoniste {
     public Orthophoniste(String username, String password) {
         this.username = username;
         this.motDePasse = password;
+    }
+
+    public Orthophoniste(String nom , String prenom , String email , String num){
+        this.nom = nom;
+        this.prenom = prenom;
+        this.email = email;
+        this.numeroDeTelephone = num;
+
+    }
+
+    public Orthophoniste() {
     }
 
 
@@ -72,6 +85,41 @@ public class Orthophoniste {
         }
 
         return loginSuccessful;
+    }
+
+    public ObservableList<Orthophoniste> getOrthophonistes() {
+        // Connect to database
+        ConnexionBdd connexionBdd = new ConnexionBdd();
+        Connection connectDb = connexionBdd.getConnection();
+        ObservableList<Orthophoniste> orthophonistes = FXCollections.observableArrayList();
+
+        if (connectDb != null) {
+            String query = "SELECT nom,prenom,email,numero_tel FROM users";
+            try (PreparedStatement preparedStatement = connectDb.prepareStatement(query);
+                 ResultSet resultSet = preparedStatement.executeQuery()) {
+
+                while (resultSet.next()) {
+                    Orthophoniste orthophoniste = new Orthophoniste();
+                    orthophoniste.setNom(resultSet.getString("nom"));
+                    orthophoniste.setPrenom(resultSet.getString("prenom"));
+                    orthophoniste.setEmail(resultSet.getString("email"));
+                    orthophoniste.setNum(resultSet.getString("numero_tel"));
+                    orthophonistes.add(orthophoniste);
+                }
+            } catch (SQLException e) {
+                e.printStackTrace();
+            } finally {
+                try {
+                    connectDb.close();
+                } catch (SQLException e) {
+                    e.printStackTrace();
+                }
+            }
+        } else {
+            System.err.println("Failed to connect to the database.");
+        }
+
+        return orthophonistes;
     }
 
 
@@ -132,5 +180,13 @@ public class Orthophoniste {
 
     public void setUsername(String username) {
         this.username = username;
+    }
+
+    public void setNum(String num){
+        this.numeroDeTelephone = num;
+    }
+
+    public String getNum(){
+        return this.numeroDeTelephone;
     }
 }

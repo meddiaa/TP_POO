@@ -51,7 +51,6 @@ public class DossiersController {
         if(nom.getText().isEmpty() || prenom.getText().isEmpty()){
             nom.setStyle("-fx-border-color: red");
             prenom.setStyle("-fx-border-color: red");
-            return;
         }else {
             nom.setStyle("-fx-border-color: none");
             prenom.setStyle("-fx-border-color: none");

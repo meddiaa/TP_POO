@@ -13,12 +13,11 @@
 <?import javafx.scene.layout.GridPane?>
 <?import javafx.scene.layout.RowConstraints?>
 
-
 <AnchorPane prefHeight="700.0" prefWidth="800.0" stylesheets="@MainMenuStyle.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tp.Controllers.ParamController">
    <children>
-      <Accordion layoutX="235.0" layoutY="175.0" prefHeight="700.0" prefWidth="800.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+      <Accordion fx:id="acc" layoutX="235.0" layoutY="175.0" prefHeight="700.0" prefWidth="800.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
         <panes>
-          <TitledPane animated="false" text="Gestion des informations personnelles">
+          <TitledPane fx:id="modif" animated="false" text="Gestion des informations personnelles">
             <content>
               <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
                      <children>
@@ -45,12 +44,12 @@
                   </AnchorPane>
             </content>
           </TitledPane>
-          <TitledPane animated="false" text="Documentation et support technique">
+          <TitledPane fx:id="documentation" animated="false" text="Documentation et support technique">
             <content>
               <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
             </content>
           </TitledPane>
-            <TitledPane animated="false" layoutX="10.0" layoutY="10.0" text="Les informations des autres utilisateurs">
+            <TitledPane fx:id="infos" animated="false" layoutX="10.0" layoutY="10.0" onDragDetected="#onInfosExpanded" text="Les informations des autres utilisateurs">
                <content>
                   <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
                      <children>
