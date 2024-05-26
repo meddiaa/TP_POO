@@ -12,6 +12,8 @@
 <?import javafx.scene.layout.ColumnConstraints?>
 <?import javafx.scene.layout.GridPane?>
 <?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
 
 <AnchorPane prefHeight="700.0" prefWidth="800.0" stylesheets="@MainMenuStyle.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tp.Controllers.ParamController">
    <children>
@@ -38,7 +40,7 @@
                               <TextField fx:id="labelNum" layoutX="55.0" layoutY="195.0" maxHeight="30.0" maxWidth="300.0" minHeight="30.0" minWidth="300.0" prefHeight="30.0" prefWidth="300.0" promptText="Numéro de téléphone" GridPane.columnIndex="1" GridPane.rowIndex="1" />
                            </children>
                         </GridPane>
-                        <Button fx:id="ButtonValider" layoutX="366.0" layoutY="537.0" maxWidth="100.0" minWidth="100.0" mnemonicParsing="false" prefWidth="100.0" styleClass="button-modifier" text="Valider" />
+                        <Button fx:id="ButtonValider" layoutX="366.0" layoutY="537.0" maxWidth="100.0" minWidth="100.0" mnemonicParsing="false" onAction="#onUpdateButtonClick" prefWidth="100.0" styleClass="button-modifier" text="Valider" />
                         <Label layoutX="385.0" layoutY="88.0" text="label" />
                      </children>
                   </AnchorPane>
@@ -46,7 +48,64 @@
           </TitledPane>
           <TitledPane fx:id="documentation" animated="false" text="Documentation et support technique">
             <content>
-              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <Text fill="#2a56b9" layoutX="41.0" layoutY="122.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Description :" underline="true">
+                           <font>
+                              <Font name="Agency FB Bold" size="22.0" />
+                           </font>
+                        </Text>
+                        <Text layoutX="65.0" layoutY="152.0" strokeType="OUTSIDE" strokeWidth="0.0" text="L'application d'orthophonie est un outil complet conçu pour simplifier et améliorer la pratique des orthophonistes, offrant une gamme étendue de fonctionnalités, y compris la gestion des patients, la planification des sessions de thérapie, le suivi des progrès des patients et des outils avancés de génération de statistiques." wrappingWidth="706.9366607666016">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Text>
+                        <Text fill="#2a56b9" layoutX="41.0" layoutY="244.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Fonctionnalités Principales :" underline="true">
+                           <font>
+                              <Font name="Agency FB Bold" size="22.0" />
+                           </font>
+                        </Text>
+                        <Text layoutX="77.0" layoutY="273.0" strokeType="OUTSIDE" strokeWidth="0.0" text="1-Gestion des patients :" underline="true">
+                           <font>
+                              <Font name="Agency FB" size="18.0" />
+                           </font>
+                        </Text>
+                        <Text layoutX="99.0" layoutY="301.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Permet aux orthophonistes d'ajouter, modifier et supprimer des informations sur leurs patients, y compris les antécédents médicaux, les coordonnées et d'autres détails pertinents." wrappingWidth="663.7367095947266">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Text>
+                        <Text layoutX="77.0" layoutY="343.0" strokeType="OUTSIDE" strokeWidth="0.0" text="2-Planification des Séances :" underline="true">
+                           <font>
+                              <Font name="Agency FB" size="18.0" />
+                           </font>
+                        </Text>
+                        <Text layoutX="97.0" layoutY="371.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Facilite la planification et la gestion des sessions de thérapie pour chaque patient, avec des outils de calendrier intuitifs et des rappels automatisés." wrappingWidth="668.5366973876953">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Text>
+                        <Text layoutX="77.0" layoutY="420.0" strokeType="OUTSIDE" strokeWidth="0.0" text="3-Suivi des Progrès :" underline="true">
+                           <font>
+                              <Font name="Agency FB" size="18.0" />
+                           </font>
+                        </Text>
+                        <Text layoutX="99.0" layoutY="451.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Permet de suivre et d'enregistrer les progrès des patients au fil du temps, en fournissant des outils pour documenter les résultats des évaluations et des sessions de thérapie." wrappingWidth="684.5366973876953">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Text>
+                        <Text layoutX="77.0" layoutY="499.0" strokeType="OUTSIDE" strokeWidth="0.0" text="4-Statistiques :" underline="true">
+                           <font>
+                              <Font name="Agency FB" size="18.0" />
+                           </font>
+                        </Text>
+                        <Text layoutX="98.0" layoutY="525.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Propose des outils avancés de génération de statistiques pour analyser les données des patients, visualiser les tendances et les résultats, et prendre des décisions éclairées basées sur des données factuelles." wrappingWidth="666.9366912841797">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Text>
+                     </children></AnchorPane>
             </content>
           </TitledPane>
             <TitledPane fx:id="infos" animated="false" layoutX="10.0" layoutY="10.0" onDragDetected="#onInfosExpanded" text="Les informations des autres utilisateurs">
