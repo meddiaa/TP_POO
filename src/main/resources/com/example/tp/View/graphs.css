@@ -1,54 +1,35 @@
-.chart {
-    -fx-background-color: white;
+#pieChart {
+    -fx-background-color: transparent;
 }
-
-.chart-plot-background {
-    -fx-background-color: white;
+#pieChart .chart-legend-item {
+    -fx-text-fill: black;
 }
-
-.chart-legend {
-    -fx-background-color: white;
-    -fx-text-fill: #123;
+#pieChart .chart-pie-label {
+    -fx-text-fill: black;
 }
-
-.chart-title {
-    -fx-text-fill: #123;
-    -fx-font-size: 16px;
-    -fx-font-weight: bold;
-}
-
-.chart-series-line {
-    -fx-stroke: #123;
-    -fx-stroke-width: 2px;
-}
-
-.chart-line-symbol {
-    -fx-background-color: #123, white;
-    -fx-background-insets: 0, 2;
-    -fx-background-radius: 5px;
-    -fx-padding: 5px;
-}
-
-.axis {
-    -fx-tick-label-fill: #123;
-    -fx-label-fill: #123;
-}
-
-.axis-label {
-    -fx-text-fill: #123;
-}
-
-
-.chart-pie {
-    -fx-background-color: #FFFFFF; /* White background */
-}
-
-.chart-pie-label {
-    -fx-text-fill: #123; /* Dark blue text color */
-}
-
-.chart-pie-tooltip {
-    -fx-background-color: #123; /* Dark blue tooltip background */
-    -fx-text-fill: #FFFFFF; /* White text color */
+#pieChart .chart-pie-tooltip {
+    -fx-background-color: rgba(255, 255, 255, 0.8);
+    -fx-text-fill: #333333;
     -fx-font-size: 12px;
+}
+#pieChart .default-color0.chart-pie {
+    -fx-pie-color: #4b88e8;
+}
+#pieChart .default-color1.chart-pie {
+    -fx-pie-color: pink;
+}
+#lineChart .chart-title {
+    -fx-text-fill: black;
+}
+#lineChart .axis-label {
+    -fx-text-fill: black;
+}
+#lineChart .axis-tick-mark {
+    -fx-stroke: black;
+}
+#lineChart .chart-legend {
+    -fx-text-fill: black; /
+}
+#lineChart .chart-series-line {
+    -fx-stroke: #4b88e8 ;
 }

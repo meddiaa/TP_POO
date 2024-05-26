@@ -14,8 +14,8 @@ import java.util.Objects;
 public class HelloApplication extends Application {
     public static Orthophoniste currentOrthophoniste;
     @Override
-    public void start(Stage stage) throws IOException {
-
+    public void start(Stage stage) throws IOException
+    {
         FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("View/seConnecter.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 850, 600);
         scene.getStylesheets().add(Objects.requireNonNull(getClass().getResource("View/style_sheet.css")).toExternalForm());
@@ -28,4 +28,5 @@ public class HelloApplication extends Application {
     public static void main(String[] args) {
         launch();
     }
+
 }

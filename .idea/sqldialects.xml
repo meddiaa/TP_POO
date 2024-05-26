@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="SqlDialectMappings">
-    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/1c4ff20e-aaf5-41a2-ba39-b5d145da9e47/console_1.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/src/main/java/com/example/tp/Controllers/SinscrireController.java" dialect="GenericSQL" />
     <file url="PROJECT" dialect="MySQL" />
   </component>

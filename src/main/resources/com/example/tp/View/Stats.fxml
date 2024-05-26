@@ -16,7 +16,7 @@
             <content>
               <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
                      <children>
-                        <PieChart layoutX="150.0" layoutY="86.0" prefHeight="500.0" prefWidth="500.0" />
+                        <PieChart id="pieChart" fx:id="pieChart" layoutX="150.0" layoutY="86.0" prefHeight="500.0" prefWidth="500.0" stylesheets="@graphs.css" />
                      </children>
                   </AnchorPane>
             </content>
@@ -25,7 +25,7 @@
             <content>
               <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
                      <children>
-                        <LineChart layoutX="100.0" layoutY="86.0" prefHeight="500.0" prefWidth="600.0" styleClass="line-chart" stylesheets="@graphs.css" title="Nombre de patients par jour" titleSide="BOTTOM">
+                        <LineChart id="lineChart" fx:id="lineChart" layoutX="100.0" layoutY="86.0" prefHeight="500.0" prefWidth="600.0" styleClass="line-chart" stylesheets="@graphs.css" title="Nombre de patients par jour" titleSide="BOTTOM">
                           <xAxis>
                             <CategoryAxis side="BOTTOM" />
                           </xAxis>
