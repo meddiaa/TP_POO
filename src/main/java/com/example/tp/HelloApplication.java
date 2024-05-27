@@ -1,6 +1,5 @@
 package com.example.tp;
 
-import com.example.tp.Controllers.MenuController;
 import com.example.tp.Models.Orthophoniste;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
@@ -9,7 +8,6 @@ import javafx.stage.Stage;
 import java.io.IOException;
 import java.util.Objects;
 
-// start
 public class HelloApplication extends Application {
     public static Orthophoniste currentOrthophoniste = new Orthophoniste();
     @Override

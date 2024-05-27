@@ -85,27 +85,97 @@ public class RendezVousController implements Initializable {
         loadPatientsData();
     }
 
-    @FXML
     public void onAjoutConsultation(ActionEvent event) throws SQLException {
-        if (NomConsultation.getText().isEmpty() || PrenomConsultation.getText().isEmpty() || Age.getText().isEmpty() || HeureConsultation.getText().isEmpty() || datePickerConsultation.getValue() == null || Durée.getValue() == null) {
-            NomConsultation.setStyle("-fx-border-color: red");
-            PrenomConsultation.setStyle("-fx-border-color: red");
-            Age.setStyle("-fx-border-color: red");
-            HeureConsultation.setStyle("-fx-border-color: red");
-            datePickerConsultation.setStyle("-fx-border-color: red");
-            Durée.setStyle("-fx-border-color: red");
+        // Expressions régulières pour valider les entrées
+        String namePattern = "^[a-zA-Z ]+$"; // Nom et prénom peuvent contenir des lettres et des espaces
+        String agePattern = "^(0?[0-9]?[0-9]|100)$"; // Âge doit être un nombre entre 0 et 100
+        String timePattern = "^([01]?[0-9]|2[0-3]):[0-5][0-9]$"; // Heure doit être au format HH:MM
+
+        // Récupérer les valeurs des champs
+        String nom = NomConsultation.getText();
+        String prenom = PrenomConsultation.getText();
+        String age = Age.getText();
+        String heure = HeureConsultation.getText();
+        LocalDate date = datePickerConsultation.getValue();
+        String duree = Durée.getValue(); // Durée est une ComboBox<String>
+
+        // Variables pour vérifier si tous les champs sont valides
+        boolean isNomValid = nom.matches(namePattern);
+        boolean isPrenomValid = prenom.matches(namePattern);
+        boolean isAgeValid = age.matches(agePattern);
+        boolean isHeureValid = heure.matches(timePattern);
+        boolean isDateValid = date != null;
+        boolean isDureeValid = duree != null;
+
+        // Vérifier si tous les champs sont valides
+        if (!isNomValid || !isPrenomValid || !isAgeValid || !isHeureValid || !isDateValid || !isDureeValid) {
+            if (!isNomValid) {
+                NomConsultation.setStyle("-fx-border-color: red");
+            } else {
+                NomConsultation.setStyle(null); // Réinitialiser le style si valide
+            }
+
+            if (!isPrenomValid) {
+                PrenomConsultation.setStyle("-fx-border-color: red");
+            } else {
+                PrenomConsultation.setStyle(null); // Réinitialiser le style si valide
+            }
+
+            if (!isAgeValid) {
+                Age.setStyle("-fx-border-color: red");
+            } else {
+                Age.setStyle(null); // Réinitialiser le style si valide
+            }
+
+            if (!isHeureValid) {
+                HeureConsultation.setStyle("-fx-border-color: red");
+            } else {
+                HeureConsultation.setStyle(null); // Réinitialiser le style si valide
+            }
+
+            if (!isDateValid) {
+                datePickerConsultation.setStyle("-fx-border-color: red");
+            } else {
+                datePickerConsultation.setStyle(null); // Réinitialiser le style si valide
+            }
+
+            if (!isDureeValid) {
+                Durée.setStyle("-fx-border-color: red");
+            } else {
+                Durée.setStyle(null); // Réinitialiser le style si valide
+            }
+
+            // Afficher une alerte à l'utilisateur
+            Alert alert = new Alert(Alert.AlertType.ERROR);
+            alert.setTitle("Erreur de validation");
+            alert.setHeaderText("Certains champs sont invalides");
+            alert.setContentText("Veuillez corriger les champs en rouge.");
+            alert.showAndWait();
         } else {
-            Consultation consultation = new Consultation(NomConsultation.getText(), PrenomConsultation.getText(), datePickerConsultation.getValue(), HeureConsultation.getText(), Durée.getValue());
-            consultation.addConsultation(datePickerConsultation.getValue(), HeureConsultation.getText(), Durée.getValue(), NomConsultation.getText(), PrenomConsultation.getText(), Integer.parseInt(Age.getText()));
+            // Tous les champs sont valides, procéder à l'ajout de la consultation
+            Consultation consultation = new Consultation(nom, prenom, date, heure, duree); // Conversion de duree en int
+            consultation.addConsultation(date, heure, duree, nom, prenom, Integer.parseInt(age));
             MessageLabel.setText("Ajout avec succès");
+
+            // Réinitialiser les champs après ajout
             NomConsultation.setText("");
             PrenomConsultation.setText("");
             Age.setText("");
             HeureConsultation.setText("");
             Durée.setValue(null);
             datePickerConsultation.setValue(null);
+
+            // Réinitialiser le style des champs
+            NomConsultation.setStyle(null);
+            PrenomConsultation.setStyle(null);
+            Age.setStyle(null);
+            HeureConsultation.setStyle(null);
+            datePickerConsultation.setStyle(null);
+            Durée.setStyle(null);
         }
     }
+
+
 
     public boolean patientExists(int numDossier) {
         ConnexionBdd connexionBdd = new ConnexionBdd();
