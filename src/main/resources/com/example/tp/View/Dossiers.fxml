@@ -23,10 +23,11 @@
             <Button fx:id="buttonListeRdv" mnemonicParsing="false" onAction="#onAfficherListeRdvClick" prefWidth="300.0" styleClass="button-afficher" text="Afficher la liste des rendez-vous" />
          </children>
       </HBox>
-      <HBox alignment="CENTER" layoutX="4.0" layoutY="223.0" prefHeight="100.0" prefWidth="790.0" spacing="65.0">
+      <HBox alignment="CENTER" layoutX="4.0" layoutY="223.0" prefHeight="100.0" prefWidth="790.0" spacing="20.0">
          <children>
-            <Button fx:id="buttonBo" mnemonicParsing="false" prefWidth="180.0" styleClass="button-afficher" text="Les BO du patient" />
-            <Button fx:id="buttonFiche" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" prefWidth="200.0" styleClass="button-afficher" text="La fiche de suivi" />
+            <Button fx:id="AjouterPatient" layoutX="263.0" layoutY="42.0" mnemonicParsing="false" prefWidth="175.0" styleClass="button-afficher" text="Ajouter un patient" />
+            <Button fx:id="buttonBo" mnemonicParsing="false" prefWidth="175.0" styleClass="button-afficher" text="Les BO du patient" />
+            <Button fx:id="buttonFiche" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" prefWidth="175.0" styleClass="button-afficher" text="La fiche de suivi" />
             <Button fx:id="buttonModif" contentDisplay="CENTER" layoutX="260.0" layoutY="10.0" mnemonicParsing="false" prefWidth="100.0" styleClass="button-modifier" text=" modifier" textAlignment="CENTER" />
             <Button fx:id="buttonSupp" contentDisplay="CENTER" layoutX="511.0" layoutY="10.0" mnemonicParsing="false" prefWidth="100.0" styleClass="button-supprimer" text="supprimer" textAlignment="CENTER" />
          </children>

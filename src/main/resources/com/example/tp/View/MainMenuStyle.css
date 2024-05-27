@@ -174,4 +174,9 @@
     -fx-text-fill: black;
 }
 
+.label-normal{
+    -fx-font-family: "Montserrat SemiBold";
+    -fx-font-size: 13px;
+    -fx-text-fill: black;
+}
 
