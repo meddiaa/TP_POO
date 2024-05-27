@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+
+
+<AnchorPane prefHeight="700.0" prefWidth="800.0" stylesheets="@MainMenuStyle.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tp.View.TestsEtAnamneses">
+   <children>
+      <TabPane layoutX="200.0" layoutY="87.0" prefHeight="700.0" prefWidth="800.0" tabClosingPolicy="UNAVAILABLE" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <tabs>
+          <Tab text="Série d'exercices">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <TableView fx:id="tabExos" accessibleRole="CHECK_BOX" layoutX="24.0" layoutY="14.0" prefHeight="550.0" prefWidth="750.0">
+                          <columns>
+                            <TableColumn fx:id="numSerieExo" prefWidth="97.60000610351562" text="Numéro de la série" />
+                            <TableColumn fx:id="nomSerieExo" prefWidth="267.199951171875" text="Nom de la série" />
+                              <TableColumn fx:id="CapaciteExos" prefWidth="385.60003662109375" text="Capacité " />
+                          </columns>
+                        </TableView>
+                        <HBox alignment="CENTER" layoutX="244.0" layoutY="574.0" prefHeight="60.0" prefWidth="310.0" spacing="20.0">
+                           <children>
+                              <Button mnemonicParsing="false" styleClass="button-afficher" text="Ajouter" />
+                              <Button fx:id="modifExo" mnemonicParsing="false" styleClass="button-modifier" text="Modifier" />
+                              <Button fx:id="SuppExo" mnemonicParsing="false" styleClass="button-supprimer" text="Supprimer" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+          <Tab text="Série de questions">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <TableView fx:id="tabQst" accessibleRole="CHECK_BOX" layoutX="24.0" layoutY="14.0" prefHeight="550.0" prefWidth="750.0">
+                           <columns>
+                              <TableColumn fx:id="numSerieQst" prefWidth="97.60000610351562" text="Numéro de la série" />
+                              <TableColumn fx:id="nomSerieQst" prefWidth="267.199951171875" text="Nom de la série" />
+                              <TableColumn fx:id="CapaciteQst" prefWidth="385.60003662109375" text="Capacité " />
+                           </columns>
+                        </TableView>
+                        <HBox alignment="CENTER" layoutX="244.0" layoutY="574.0" prefHeight="60.0" prefWidth="310.0" spacing="20.0">
+                           <children>
+                              <Button fx:id="AjouterSerieAst" mnemonicParsing="false" styleClass="button-afficher" text="Ajouter" />
+                              <Button fx:id="ModifSerieQst" mnemonicParsing="false" styleClass="button-modifier" text="Modifier" />
+                              <Button fx:id="SuppQst" mnemonicParsing="false" styleClass="button-supprimer" text="Supprimer" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+            <Tab text="Anamnèses">
+               <content>
+                  <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <TableView fx:id="tabAnam" accessibleRole="CHECK_BOX" layoutX="24.0" layoutY="14.0" prefHeight="550.0" prefWidth="750.0">
+                           <columns>
+                              <TableColumn fx:id="numAna" prefWidth="116.800048828125" text="Numéro de l'anamnèse" />
+                              <TableColumn fx:id="nomAna" prefWidth="324.8000183105469" text="Nom de l'anamnèse" />
+                           </columns>
+                        </TableView>
+                        <HBox alignment="CENTER" layoutX="244.0" layoutY="574.0" prefHeight="60.0" prefWidth="310.0" spacing="20.0">
+                           <children>
+                              <Button fx:id="AjouterAna" mnemonicParsing="false" styleClass="button-afficher" text="Ajouter" />
+                              <Button fx:id="ModifSerieAna" mnemonicParsing="false" styleClass="button-modifier" text="Modifier" />
+                              <Button fx:id="SuppAna" mnemonicParsing="false" styleClass="button-supprimer" text="Supprimer" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </AnchorPane>
+               </content>
+            </Tab>
+        </tabs>
+      </TabPane>
+   </children>
+</AnchorPane>
