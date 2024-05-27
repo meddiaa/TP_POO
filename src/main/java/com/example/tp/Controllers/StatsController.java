@@ -74,7 +74,7 @@ public class StatsController {
                         "WHERE date BETWEEN ? AND ? " +
                         "GROUP BY formatted_date";
                 String atelierQuery = "SELECT DATE_FORMAT(date, '%Y-%m-%d') AS formatted_date, COUNT(*) AS patient_count " +
-                        "FROM ateliers " +
+                        "FROM atelier " +
                         "WHERE date BETWEEN ? AND ? " +
                         "GROUP BY formatted_date";
                 PreparedStatement consultationStmt = connection.prepareStatement(consultationQuery);
