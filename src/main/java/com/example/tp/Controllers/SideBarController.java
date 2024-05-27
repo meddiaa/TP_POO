@@ -1,5 +1,6 @@
 package com.example.tp.Controllers;
 
+import com.example.tp.Models.UserSession;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -21,6 +22,14 @@ public class SideBarController {
 
     @FXML
     private BorderPane bp;
+
+    @FXML
+    public void initialize() {
+        String userName = UserSession.getInstance().getUserName();
+        if (userName != null) {
+            userLabel.setText(userName);
+        }
+    }
 
     @FXML
     public void init(ActionEvent event, String user) {
@@ -50,20 +59,20 @@ public class SideBarController {
 
     @FXML
     public void onRDVClick(ActionEvent event) throws IOException {
-       Parent root = null;
-       root = FXMLLoader.load(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/RendzVous.fxml")));
-       this.bp.setCenter(root);
+        Parent root = null;
+        root = FXMLLoader.load(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/RendzVous.fxml")));
+        this.bp.setCenter(root);
     }
 
     public void onAccClick(ActionEvent event) throws IOException {
-       // load the MainMenu again and set the username
-         FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/MainMenu.fxml"));
-            Parent root = loader.load();
-            MenuController controller = loader.getController();
-            Scene newScene = new Scene(root);
-            Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
-            stage.setScene(newScene);
-            stage.show();
+        // load the MainMenu again and set the username
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/tp/View/MainMenu.fxml"));
+        Parent root = loader.load();
+        MenuController controller = loader.getController();
+        Scene newScene = new Scene(root);
+        Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        stage.setScene(newScene);
+        stage.show();
     }
 
     public void onLogoutClick(ActionEvent event) throws IOException {
