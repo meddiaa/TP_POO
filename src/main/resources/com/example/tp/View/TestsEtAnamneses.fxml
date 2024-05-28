@@ -8,7 +8,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.HBox?>
 
-
 <AnchorPane prefHeight="700.0" prefWidth="800.0" stylesheets="@MainMenuStyle.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tp.Controllers.TestsEtAnamneseController">
    <children>
       <TabPane layoutX="200.0" layoutY="87.0" prefHeight="700.0" prefWidth="800.0" tabClosingPolicy="UNAVAILABLE" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
@@ -26,7 +25,7 @@
                         </TableView>
                         <HBox alignment="CENTER" layoutX="244.0" layoutY="574.0" prefHeight="60.0" prefWidth="310.0" spacing="20.0">
                            <children>
-                              <Button mnemonicParsing="false" styleClass="button-afficher" text="Ajouter" />
+                              <Button mnemonicParsing="false" onAction="#onAjouteSerieExo" styleClass="button-afficher" text="Ajouter" />
                               <Button fx:id="modifExo" mnemonicParsing="false" styleClass="button-modifier" text="Modifier" />
                               <Button fx:id="SuppExo" mnemonicParsing="false" styleClass="button-supprimer" text="Supprimer" />
                            </children>
@@ -48,7 +47,7 @@
                         </TableView>
                         <HBox alignment="CENTER" layoutX="244.0" layoutY="574.0" prefHeight="60.0" prefWidth="310.0" spacing="20.0">
                            <children>
-                              <Button fx:id="AjouterSerieAst" mnemonicParsing="false" styleClass="button-afficher" text="Ajouter" />
+                              <Button fx:id="AjouterSerieAst" mnemonicParsing="false" onAction="#onAjouteSerieQst" styleClass="button-afficher" text="Ajouter" />
                               <Button fx:id="ModifSerieQst" mnemonicParsing="false" styleClass="button-modifier" text="Modifier" />
                               <Button fx:id="SuppQst" mnemonicParsing="false" styleClass="button-supprimer" text="Supprimer" />
                            </children>
