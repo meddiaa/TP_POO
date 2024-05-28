@@ -9,7 +9,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.VBox?>
 
-
 <AnchorPane prefHeight="500.0" prefWidth="700.0" stylesheets="@MainMenuStyle.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tp.Controllers.AjouterPatientController">
    <children>
       <Accordion prefHeight="500.0" prefWidth="700.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
@@ -42,7 +41,7 @@
                               <TextField fx:id="Proffesion" />
                            </children>
                         </VBox>
-                        <Button fx:id="buttonSaveAdulte" layoutX="301.0" layoutY="383.0" mnemonicParsing="false" styleClass="button-modifier" text="Sauvgarder" />
+                        <Button fx:id="buttonSaveAdulte" layoutX="301.0" layoutY="383.0" mnemonicParsing="false" onAction="#buttonSaveAdulte" styleClass="button-modifier" text="Sauvgarder" />
                      </children>
                   </AnchorPane>
             </content>
@@ -75,7 +74,7 @@
                               <DatePicker fx:id="DatePickerEnfant" prefWidth="250.0" />
                            </children>
                         </VBox>
-                        <Button fx:id="buttonSaveEnfant" layoutX="299.0" layoutY="362.0" mnemonicParsing="false" styleClass="button-modifier" text="Sauvgarder" />
+                        <Button fx:id="buttonSaveEnfant" layoutX="299.0" layoutY="362.0" mnemonicParsing="false" onAction="#buttonSaveEnfant" styleClass="button-modifier" text="Sauvgarder" />
                      </children>
                   </AnchorPane>
             </content>

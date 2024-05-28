@@ -28,8 +28,8 @@
     -fx-stroke: black;
 }
 #lineChart .chart-legend {
-    -fx-text-fill: black; /
+    -fx-text-fill: black;
 }
 #lineChart .chart-series-line {
-    -fx-stroke: #4b88e8 ;
+    -fx-stroke: #4b88e8;
 }

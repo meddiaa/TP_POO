@@ -35,7 +35,8 @@ public class StatsController {
         Connection connection = connexionBdd.getConnection();
         if (connection != null) {
             try {
-                String query = "SELECT gender, COUNT(*) AS count FROM patients GROUP BY gender";
+                // Requête pour exclure les valeurs NULL
+                String query = "SELECT gender, COUNT(*) AS count FROM patients WHERE gender IS NOT NULL GROUP BY gender";
                 PreparedStatement stmt = connection.prepareStatement(query);
                 ResultSet rs = stmt.executeQuery();
                 ObservableList<PieChart.Data> pieChartData = FXCollections.observableArrayList();
@@ -57,6 +58,7 @@ public class StatsController {
         }
     }
 
+
     private void loadLineChartData() {
         ConnexionBdd connexionBdd = new ConnexionBdd();
         Connection connection = connexionBdd.getConnection();
@@ -74,7 +76,7 @@ public class StatsController {
                         "WHERE date BETWEEN ? AND ? " +
                         "GROUP BY formatted_date";
                 String atelierQuery = "SELECT DATE_FORMAT(date, '%Y-%m-%d') AS formatted_date, COUNT(*) AS patient_count " +
-                        "FROM atelier " +
+                        "FROM ateliers " +
                         "WHERE date BETWEEN ? AND ? " +
                         "GROUP BY formatted_date";
                 PreparedStatement consultationStmt = connection.prepareStatement(consultationQuery);
@@ -95,7 +97,8 @@ public class StatsController {
 
                 Map<String, Integer> patientCountMap = new HashMap<>();
 
-                while (consultationRs.next()) {
+                while (consultationRs.next())
+                {
                     String formattedDate = consultationRs.getString("formatted_date");
                     int patientCount = consultationRs.getInt("patient_count");
                     patientCountMap.merge(formattedDate, patientCount, Integer::sum);
