@@ -1,5 +1,4 @@
 package com.example.tp.Models;
-
 import com.example.tp.ConnexionBdd;
 
 import java.sql.Connection;

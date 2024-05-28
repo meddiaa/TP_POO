@@ -96,6 +96,11 @@ public class SideBarController {
         root = FXMLLoader.load(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/Param.fxml")));
         this.bp.setCenter(root);
     }
+    public void onTestClick(ActionEvent event) throws IOException {
+        Parent root = null;
+        root = FXMLLoader.load(Objects.requireNonNull(getClass().getResource("/com/example/tp/View/TestsEtAnamneses.fxml")));
+        this.bp.setCenter(root);
+    }
 
 
 }

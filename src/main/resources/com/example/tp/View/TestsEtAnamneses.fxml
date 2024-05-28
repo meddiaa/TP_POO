@@ -9,7 +9,7 @@
 <?import javafx.scene.layout.HBox?>
 
 
-<AnchorPane prefHeight="700.0" prefWidth="800.0" stylesheets="@MainMenuStyle.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tp.View.TestsEtAnamneses">
+<AnchorPane prefHeight="700.0" prefWidth="800.0" stylesheets="@MainMenuStyle.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tp.Controllers.TestsEtAnamneseController">
    <children>
       <TabPane layoutX="200.0" layoutY="87.0" prefHeight="700.0" prefWidth="800.0" tabClosingPolicy="UNAVAILABLE" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
         <tabs>
