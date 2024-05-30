@@ -23,10 +23,9 @@
                               <TableColumn fx:id="CapaciteExos" prefWidth="385.60003662109375" text="Capacité " />
                           </columns>
                         </TableView>
-                        <HBox alignment="CENTER" layoutX="244.0" layoutY="574.0" prefHeight="60.0" prefWidth="310.0" spacing="20.0">
+                        <HBox alignment="CENTER" layoutX="244.0" layoutY="573.0" prefHeight="60.0" prefWidth="310.0" spacing="20.0">
                            <children>
                               <Button mnemonicParsing="false" onAction="#onAjouteSerieExo" styleClass="button-afficher" text="Ajouter" />
-                              <Button fx:id="modifExo" mnemonicParsing="false" styleClass="button-modifier" text="Modifier" />
                               <Button fx:id="SuppExo" mnemonicParsing="false" styleClass="button-supprimer" text="Supprimer" />
                            </children>
                         </HBox>
@@ -48,7 +47,6 @@
                         <HBox alignment="CENTER" layoutX="244.0" layoutY="574.0" prefHeight="60.0" prefWidth="310.0" spacing="20.0">
                            <children>
                               <Button fx:id="AjouterSerieAst" mnemonicParsing="false" onAction="#onAjouteSerieQst" styleClass="button-afficher" text="Ajouter" />
-                              <Button fx:id="ModifSerieQst" mnemonicParsing="false" styleClass="button-modifier" text="Modifier" />
                               <Button fx:id="SuppQst" mnemonicParsing="false" styleClass="button-supprimer" text="Supprimer" />
                            </children>
                         </HBox>
@@ -63,14 +61,14 @@
                         <TableView fx:id="tabAnam" accessibleRole="CHECK_BOX" layoutX="24.0" layoutY="14.0" prefHeight="550.0" prefWidth="750.0">
                            <columns>
                               <TableColumn fx:id="numAna" prefWidth="116.800048828125" text="Numéro de l'anamnèse" />
-                              <TableColumn fx:id="nomAna" prefWidth="324.8000183105469" text="Nom de l'anamnèse" />
+                              <TableColumn fx:id="nomAna" prefWidth="206.39999389648438" text="Nom de l'anamnèse" />
+                              <TableColumn fx:id="typeAna" prefWidth="444.79998779296875" text="Type " />
                            </columns>
                         </TableView>
                         <HBox alignment="CENTER" layoutX="244.0" layoutY="574.0" prefHeight="60.0" prefWidth="310.0" spacing="20.0">
                            <children>
-                              <Button fx:id="AjouterAna" mnemonicParsing="false" styleClass="button-afficher" text="Ajouter" />
-                              <Button fx:id="ModifSerieAna" mnemonicParsing="false" styleClass="button-modifier" text="Modifier" />
-                              <Button fx:id="SuppAna" mnemonicParsing="false" styleClass="button-supprimer" text="Supprimer" />
+                              <Button fx:id="AjouterAna" mnemonicParsing="false" onAction="#onAjouteAnamnèse" styleClass="button-afficher" text="Ajouter" />
+                              <Button fx:id="SuppAna" mnemonicParsing="false" onAction="#onSupprimeAnam" styleClass="button-supprimer" text="Supprimer" />
                            </children>
                         </HBox>
                      </children>

@@ -1,18 +1,35 @@
 package com.example.tp.Models;
 
-import java.util.ArrayList;
+import java.util.List;
 
-public abstract class Anamnese {
-    protected ArrayList<QuestionAnam> questions;
+public abstract class Anamnese
+{
+    protected int id;
+    protected String nom;
+    protected String type;
+    protected List<String> questions;
 
-    public ArrayList<QuestionAnam> getQuestions() {
-        return questions;
+    public Anamnese(int id, String nom, String type) {
+        this.id = id;
+        this.nom = nom;
+        this.type = type;
     }
 
-    public  abstract void ajouterQuestion(QuestionAnam q);
-    public  void deleteQuestion(int ind){
-        if (ind >= 0 && ind < questions.size())
-            questions.remove(ind);
-        else System.out.println("Index non valid , No question has been removed");
+    public int getId() {
+        return id;
+    }
+
+    public String getNom() {
+        return nom;
+    }
+
+    public String getType() {
+        return type;
+    }
+
+    public abstract void ajouterQuestions();
+
+    public List<String> getQuestions() {
+        return questions;
     }
 }

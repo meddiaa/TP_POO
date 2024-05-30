@@ -1,5 +1,6 @@
 package com.example.tp.Controllers;
 
+import com.example.tp.ConnexionBdd;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
@@ -8,7 +9,10 @@ import javafx.scene.control.ListView;
 import javafx.scene.control.TextField;
 import com.example.tp.Models.SerieQst;
 
+import java.sql.Connection;
+import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.sql.Statement;
 
 public class AjouterExerciceController {
     private SerieQst serieqst;
@@ -52,7 +56,8 @@ public class AjouterExerciceController {
             showErrorAlert(e.getMessage());
         }
     }
-    private void showSuccessAlert() {
+
+   private void showSuccessAlert() {
         Alert alert = new Alert(Alert.AlertType.INFORMATION);
         alert.setTitle("Question ajoutée");
         alert.setHeaderText(null);
