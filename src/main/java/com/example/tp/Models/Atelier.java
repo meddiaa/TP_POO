@@ -34,7 +34,7 @@ public class Atelier extends Rdv{
     public void addAtelier(List<Integer> patientIds) {
         ConnexionBdd connexionBdd = new ConnexionBdd();
         Connection connectDb = connexionBdd.getConnection();
-        String queryAtelier = "INSERT INTO atelier (date, heure, duree, thematique) VALUES (?, ?, ?, ?)";
+        String queryAtelier = "INSERT INTO ateliers (date, heure, duree, thematique) VALUES (?, ?, ?, ?)";
         String queryAtelierPatient = "INSERT INTO ateliers_patients (id_atelier, id_patient) VALUES (?, ?)";
 
         try (PreparedStatement preparedStatementAtelier = connectDb.prepareStatement(queryAtelier, Statement.RETURN_GENERATED_KEYS)) {
@@ -101,7 +101,7 @@ public class Atelier extends Rdv{
         Connection connectDb = connexionBdd.getConnection();
         List<Atelier> ateliers = new ArrayList<>();
         if (connectDb != null) {
-            String query = "SELECT date, heure FROM atelier WHERE id_atelier = ?";
+            String query = "SELECT date, heure FROM ateliers WHERE id_atelier = ?";
             try (PreparedStatement preparedStatement = connectDb.prepareStatement(query)) {
                 for (int atelierId : atelierIds) {
                     preparedStatement.setInt(1, atelierId);

@@ -8,7 +8,8 @@ import javafx.stage.Stage;
 import java.io.IOException;
 import java.util.Objects;
 
-public class HelloApplication extends Application {
+public class HelloApplication extends Application
+{
     public static Orthophoniste currentOrthophoniste = new Orthophoniste();
     @Override
     public void start(Stage stage) throws IOException
